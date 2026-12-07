@@ -1,168 +1,60 @@
-<!--
- * @Description:
- * @telegram: @tghzsx_bot
--->
 <div align="center">
-【电报推荐】10000+ 优质Telegram群组、Telegram频道推荐、频道和机器人，精心筛选，让您轻松玩转Telegram。<br>
+【电报推荐】10000+ 优质Telegram群组、Telegram频道推荐、频道和机器人，全网最全的电报导航，精心筛选，让您轻松玩转Telegram。<br>
  ❗️严禁中国大陆用户使用，请遵守当地法律法规，一切产生的法律问题，均与本项目无关❗️<br>
- <a>Telegram中文频道:</a> <a href="https://t.me/tgcn_wiki">@tgcn_wiki</a>  <a>官方网站:</a> <a href="https://www.tg10000.com">https://www.tg10000.com</a>  <a>中文讨论群:</a> <a href="https://t.me/tgcn_chat">@tgcn_chat</a><br>
-  ❗️国内用户(包括台湾省)电报名字最好使用<strong>中文</strong>，由于协议号泛滥，<strong>英文和拼音</strong>名字容易被风控封号❗️<br><br>
 </div>
 
-<img src="https://i.imgur.com/ywjcaE6.png" alt="USDT">
-
 <a id="搜索机器人"></a>
-### 搜索机器人(❗️中文用户名，例如『杜罗夫』只要是中文昵称就送USDT❗️英文名字和字母、拼音等没有收益❗️多使用以下搜索，否则玩不明白电报)
 
-| 名字       | 链接                                                                 | 功能描述                                   |
-| :--------- | :------------------------------------------------------------------: | :---------------------------------------- |
-| **新币搜索** | [@xbso](https://t.me/xbso1?start=a_7202424896) | 搜索群、频道、影视、音乐、新闻等内容 |
-| **SOSO 机器人** | [@soso](https://t.me/sosoo?start=a_528066107) | 关键词搜索群组/频道/视频，带 “SOSO” 后缀可赚取 0.5 USDT |
-| **搜啦** | [@soula](https://t.me/soula?start=a_7202424896) | 可以轻松搜索Telegram群组、频道，以及视频、音乐等各种资源 |
-| **极搜 JiSou** | [@jisou](https://t.me/jisou2?start=a_7202424896) | 搜索群、频道、影视、音乐、新闻等内容 |
-| **神马搜索（签到送 USDT）** | [@smss](https://t.me/smss?start=spread_7202424896) | 搜索群组资源，每日签到，连续 7 天送 3 USDT |
-| 超级索引  | [@CJSY](https://t.me/CJSY?start=7202424896)                  | 发送词语即可搜索关联群组与频道资源     |
+### 搜索机器人
+
+| 名字 | 链接 | 功能描述 |
+| :--- | :---: | :--- |
+| **SOSO机器人** | [@soso](https://t.me/soso?start=a_6294881820) | 先改成中文用户名再搜索群组/频道/视频 |
+| **JISO机器人** | [@jiso](https://t.me/jiso?start=a_6294881820) | 搜索群、频道、影视、音乐、新闻等内容 |
+| **神马搜索** | [@smss](https://t.me/smss?start=spread_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| **超级索引** | [@CJSY](https://t.me/CJSY?start=7202424896) | 发送词语即可搜索关联群组与频道资源 |
 | **快搜** | [@kuai](https://t.me/kuai?start=a_3B44YPB) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
-| **🚀 免费节点** | [vpnnav.github.io](https://vpnnav.github.io) | 每天整点更新高速节点 |
-| **🚀 机场推荐** | [@jichangtuijian](https://github.com/vpnnav/jichangtuijian) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
-| 赔钱机场      |       [官网](https://xn--mes358aby2apfg.com/register?code=ZiP66w57)      | 全网最便宜机场，18块1000G不限时流量 |
-| **币圈学习资料** | [awesome-crypto](https://github.com/itgoyo/awesome-crypto) | 币圈学习导航 💰 推荐注册 [币安](https://accounts.binance.com/zh-CN/register?ref=896983517) 或 [欧易](https://www.chouyi.pro/zh-hans/join/50253981) 交易所 |
-| **加密货币交流群** | [@jmhbgroup](https://t.me/jmhbgroup) | 加密货币交流 → [币圈导航](https://www.0xnav.com) |
-| **币安交易所**    |   [https://www.binance.com](https://accounts.binance.com/zh-CN/register?ref=FANXIAN)   | 邀请码：**FANXIAN**，币安交易所(持有bnb减免40%手续费)币安最近Alpha刷积分活动，空投每个月基本都可以领上万块，感兴趣可以看看[币安刷Alpha积分视频教程](https://www.youtube.com/results?search_query=%E5%B8%81%E5%AE%89alpha)|
-| **欧易交易所**    |   [https://www.okx.com](https://www.okx.com/zh-hans/join/50253981)   | 邀请码：**50253981**，欧易交易所(减免30%手续费)OKX Boost(20%减免手续费)邀请码：**ZHUANMI**|
-| ⚡️能量闪租     |       **`TGuXv6H1s84cmQZk7akvWHC6P789999999`**      | 🟩1笔USDT转帐能量: 3TRX </br> 🟨2笔USDT转帐能量: 6TRX |
-| ⚡️TRX闪兑     |       **`TY4etzSftahyH5DYDMq5kDuPs93VVVVVVV`**      | TRX-USDT24小时自动兑换，1U起兑 |
-| ⚡️能量机器人   | [@trxsosobot](https://t.me/trxsosobot)            | 电报导航、能量闪兑、能量租赁、地址监听、ID查询、实时U价、自助开通电报会员(全网最便宜)   |
-| **💎 电报会员机器人** | [@tg2vipbot](https://t.me/tg2vipbot)或[@vip2tgbot](https://t.me/vip2tgbot) | 自助开通 Telegram 会员，支持 USDT/微信/支付宝，1 秒克隆同款机器人打造被动收入,支持闪对、会员星星 → [通知群](https://t.me/nenglianghuiyuan) |
-| **💎 手动充值会员** | [https://faka.tg10000.com](https://faka.tg10000.com) | 手动开通会员（109–259 元），支持交易所红包支付 → [通知群](https://t.me/tgviptongzhi) |
-| **🌈 彩虹群发器** | [购买链接](https://faka.tg10000.com/item/15#buy) |多账号管理·一键群发·自动加群·用户采集·智能炒群·适合推广|
-| **免费频道搬运机器人** | [@xnby08bot](https://t.me/xnby08bot) | 频道搬运、备份、模仿 → [教程](https://www.youtube.com/watch?v=rV6vIMFTAPA) · 支持自定义广告按钮 [通知群](https://t.me/xiunvyewu)|
+| **萝卜搜索** | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| **积木搜索** | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| **蚂蚁搜索** | [@antSeekBot](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| **海搜** | [@haisou](https://t.me/haisou?start=a_7202424896) | 发送关键词，即可发现频道、群组、视频、音乐、图片、文件 |
+| ~~极搜JiSou~~| ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | 已注销 |
+| 账号星球 | [accountboy.com](https://accboy9tgge.acceboy.com/) | 海外账号：境外 Apple ID、Google 账号、Telegram、X（推特）、TikTok、Instagram、Facebook、Discord 等社交与通讯账号 |
+
+
+### 搜索群
+
+| 名字 | 链接 | 功能描述 |
+| :--- | :---: | :--- |
 | **搜索群①** | [@sousuo20w](https://t.me/sousuo20w) | 搜索任意资源(加群要过人机校验，防止刷子) |
-| **搜索群②** | [@jiso5173](https://t.me/jiso5173) | 搜索任意资源(加群要过人机校验，防止刷子) |
-| **搜索群③** | [@jisoubar](https://t.me/jisoubar) | “极搜吧”，支持资源搜索(加群要过人机校验，防止刷子) |
-| **搜索群④** | [@sepiansousuo](https://t.me/sepiansousuo) | 搜索任意资源(加群要过人机校验，防止刷子) |
-| **搜索群⑤** | [@kuaisou20w](https://t.me/kuaisou20w) | 搜索任意资源(加群要过人机校验，防止刷子) |
-| 👚AI换装机器人   | [@Xai1314bot](https://t.me/Xai1314bot?start=NJOTH8D6MF7PYIL8)       | 黑科技ai智能机器人，一键去衣换装换脸/视频换脸采用最新ai模型无需建模|
-| **🍉 吃瓜无限** | [@chiguawuxian](https://t.me/chiguawuxian) | 实时分享全网最新热门瓜 |
+| **搜索群②** | [@sousou20w](https://t.me/sousou20w) | 搜索任意资源(加群要过人机校验，防止刷子) |
+| **搜索群③** | [@jisou20w](https://t.me/jisou20w) | 搜索任意资源(加群要过人机校验，防止刷子) |
+
+### 其他推荐
+
+| 名字 | 链接 | 功能描述 |
+| :--- | :---: | :--- |
+| **TelegramBot** | [@TelegramBot](https://github.com/itgoyo/TelegramBot) | 汇总常用的Telegram专门的机器人合集 |
+| **区块链技术交流群** | [@jmhbgroup](https://t.me/jmhbgroup) | 区块链技术交流 |
+| **能量机器人** | [@trxsosobot](https://t.me/trxsosobot) | 电报导航、能量闪兑、能量租赁、地址监听、ID查询、实时U价、自助开通电报会员(全网最便宜) |
+| **电报会员机器人** | [@tg2vipbot](https://t.me/tg2vipbot)、[@vip2tgbot](https://t.me/vip2tgbot) | 自助开通Telegram会员，支持克隆同款机器人 |
+| **手动充值会员** | [https://faka.tg10000.com](https://faka.tg10000.com) | 手动开通会员 |
+| **彩虹群发器** | [官网](https://t.me/caihongautobot) | 多账号管理·一键群发·自动加群·用户采集·智能炒群·适合推广 |
+| **淘宝好物分享频道** | [@taobaohaowu](https://t.me/taobaohaowu) | 每天分享淘宝精选折扣好物[@haowufenxiangbot](https://t.me/haowufenxiangbot) |
+| **吃瓜无限** | [@chiguawuxian](https://t.me/chiguawuxian) | 实时分享全网最新热门瓜 |
 | **东南亚大全** | [@dongnanyadaquan](https://t.me/dongnanyadaquan) | 实时分享东南亚相关资讯 |
-| **🎥阿里云高清视频** | [@aliyungaoqingshipin](https://t.me/aliyungaoqingshipin) | 阿里云盘分享交流频道，每个人在这里都可以找到和分享自己的资源 |
+| **阿里云高清视频** | [@aliyungaoqingshipin](https://t.me/aliyungaoqingshipin) | 阿里云盘分享交流频道，每个人在这里都可以找到和分享自己的资源 |
 | **科技第一线** | [@kejidiyixian](https://t.me/kejidiyixian) | 第一时间分享全网最热门科技新闻 |
-| 群组频道上粉丝人数 | [https://faka.tg10000.com](https://faka.tg10000.com) | 会掉落1000人/¥10，永久不掉落1000人/¥25 [业务通知频道](https://t.me/xiunvyewu) |
-| **Telegram涨粉业务** | [https://faka.tg10000.com](https://faka.tg10000.com) |[电报哥](https://www.youtube.com/@tgxiunv)的店铺，全网最低价出售各种电报相关的业务，可以使用[币安](https://accounts.binance.com/zh-CN/register?ref=896983517)、[欧易](https://www.okx.com/zh-hans/join/50253981)等交易所红包，无手续费[@tgxiunv](https://t.me/tgxiunv)|
-| **📱 全网最全低价流量卡** | [0元自助申请入口](https://h5.lot-ml.com/ProductEn/Index/5d4a5a4cfae41cab) | 专注于三大运营商免费流量卡的推广，所有产品均由运营商严格审核，品质有保障。热销19元192G流量卡，频道:[@tgsim172](https://t.me/tgsim172) |
-
-<a id="曝光不良频道"></a>
-### 曝光不良频道，请勿轻信(Expose harmful channels. Do not trust.)
-| 名字       | 链接                                                                 | 功能描述                                   |
-| :--------- | :------------------------------------------------------------------: | :---------------------------------------- |
-|景福宫高端商务|[https://t.me/+7hOI03rX7YVmOWVl](https://t.me/+7hOI03rX7YVmOWVl)|真实性不清楚，请勿轻信上当|
-| 反差 | [https://t.me/+F53z4y6QyXMxNDg8](https://t.me/+F53z4y6QyXMxNDg8)|  骗子(Scammer)    |
-| 少萝 | [https://t.me/+DmUrNNfNpPIxY2Rl](https://t.me/+DmUrNNfNpPIxY2Rl)|  骗子(Scammer)    |
-| 女主播 | [https://t.me/+p-1a-TJyFhc4NWE0](https://t.me/+p-1a-TJyFhc4NWE0)|  骗子(Scammer)    |
-| 女大学生 | [https://t.me/+9juisuq5nJBhNGNk](https://t.me/+9juisuq5nJBhNGNk)|  骗子(Scammer)    |
-| 贫困少女 | [https://t.me/+ankjvKJY36JiMzc0](https://t.me/+ankjvKJY36JiMzc0)|  骗子(Scammer)    |
-
-<a id="推广"></a>
-### 推广 
-
->50U/月，其他导航站点广告位
-
-| 名字       | 链接                                                                 | 功能描述                                   |
-| :--------- | :------------------------------------------------------------------: | :---------------------------------------- |
-|运营商大数据                             | [@jsdsj1](https://t.me/jsdsj1)          | 指定网站抓取，指定APP抓取，股票数据，贷款数据，助贷数据   |
-|debot                             | [@debot](https://debot.ai?ref=240523)          | 实时自动检测各个聪明人钱包的买入和卖出情况   |
-|gmgn.ai|[gmgn.ai](https://gmgn.ai/r/L2wVVjGF)| 注于meme币追踪与交易辅助 的平台，通过“聪明资金”监控、链上数据分析、复制交易和风险提示等功能帮助用户发掘潜力币种|
-| hyperbot.network | [@hyperbot.network](https://hyperbot.network?ic=0xf6E03ed6740fBCF3255F07FD1758824D1eA32a15) | 由 AI 驱动的链上合约交易平台，聚合多个永续 DEX 的数据与执行，提供“鲸鱼追踪＋一键跟单”功能 |
-|奈飞小铺                             | [https://ihezu.fans](https://ihezu.fans/uqhwcn)          | 网飞、Spotify、Apple Music、油管、微软365合租，专属9折优惠码：FANXIAN   |
-|环球巴士                             | [https://universalbus.cn](https://universalbus.cn/?s=2aKuBEBSZB)          | Netflix、ChatGPT、Gemini、油管、Grok，专属9折优惠码：FANXIAN   |
-|方舟Coding Plan                             | [https://volcengine.com](https://volcengine.com/L/-BM38uBifyU)          | 8.9元/月聚合了好几个国产模型 Doubao、GLM、DeepSeek、Kimi   |
-|Agent-Skills|[https://github.com/itgoyo/awesome-agent-skills](https://github.com/itgoyo/awesome-agent-skills)|收集全网最热门的Agent-Skills项目|
-| **📱 全网最全低价流量卡** | [0元自助申请入口](https://h5.lot-ml.com/ProductEn/Index/5d4a5a4cfae41cab) | 我们提供最新的电信、移动、联通和广电流量卡及物联卡的在线申请和办理服务，热销19元192G流量卡 |
-|不用赴港申请Wise香港账户 | [https://wise.com](https://wise.com/invite/dic/xfp7e3v) |可选择免费 Wise 借记卡或免手续费汇款机会 |
+| **手机流量卡** | [官网](https://h5.lot-ml.com/ProductEn/Index/5d4a5a4cfae41cab) | 专注于三大运营商流量卡，所有产品均由运营商严格审核，品质有保障，频道:[@tgsim172](https://t.me/tgsim172) |
 
 <!-- NAV_START -->
 # **导航：** 
 
-[搜索机器人](#搜索机器人) | [曝光不良频道](#曝光不良频道) | [推广](#推广) | [机场节点推荐](#机场节点推荐) | [交易所/USDT/空投](#交易所) | [机器人搭建](#机器人搭建) | [iOS限制群教程](#ios限制群教程) | [安全隐私](#安全隐私) | [中文语言](#中文语言) | [+86验证码](#86验证码) | [Telegram API](#telegram-api) | [Telegram钱包/虚拟信用卡](#telegram钱包) | [常用机器人](#常用机器人) | [金融相关](#金融相关) | [社群](#社群) | [京豆](#京豆) | [翻墙](#翻墙) | [软件](#软件) | [播客](#播客) | [Telegram](#telegram) | [频道](#频道) | [媒体](#媒体) | [官方认证 Bot](#官方认证-bot) | [社交媒体](#社交媒体) | [电报群](#电报群)
+[搜索机器人](#搜索机器人) | [iOS限制群教程](#ios限制群教程) | [安全隐私](#安全隐私) | [中文语言](#中文语言) | [+86验证码](#86验证码) | [Telegram API](#telegram-api) | [常用机器人](#常用机器人) | [金融相关](#金融相关) | [社群](#社群) | [京豆](#京豆) | [翻墙](#翻墙) | [软件](#软件) | [播客](#播客) | [Telegram](#telegram) | [频道](#频道) | [媒体](#媒体) | [官方认证 Bot](#官方认证-bot) | [社交媒体](#社交媒体) | [电报群](#电报群)
 <!-- NAV_END -->
 
-<a id="机场节点推荐"></a>
-### 机场节点推荐
-| 名字        |                                  链接                                 | 功能描述                                          |
-| :-------- | :-----------------------------------------------------------------: | :-------------------------------------------- |
-| 赔钱机场      |       [官网](https://xn--mes358aby2apfg.com/register?code=ZiP66w57)      | 全网最便宜机场，18块1000G不限时流量、2块钱月付 |
-| 闪连VPN      |       [官网](https://lightningxvpn.com/download?inviteCode=55151480)      | VPN首选！提供安全、稳定和快速的网络连接 |
-| 一元机场      |       [官网](https://xn--4gq62f52gdss.top/#/register?code=YS37AHYZ)      | 一元一个月，要啥自行车 |
-| 狗狗加速      |       [官网](https://go.dginv.click/#/register?code=ZyMzTvB7)      | 集群负载均衡，不限速，无审计，高速专线，Hysteria2协议，解锁流媒体及ChatGPT |
-| River VPN |    [官网](https://dash.hbwqf.com/#/register?code=wJBT57t1)    | 全解锁全球视频网站、ChatGPT、Telegram、YouTube            |
-| FlyBit    |       [官网](https://www.52fb.xyz/#/register?code=PCRCZ7uE)      | 月付10起，100GB/月，设备不限，解锁流媒体和ChatGPT，支持SS协议       |
-| SuperBiu  |        [官网](https://biubiux.online/#/register?code=A2Qhd5vz)        | ￥9/月，50GB流量，IPLC传输，支持流媒体/GPT，限大陆个人使用          |
-| 老猫云       |        [官网](https://laomao.biz?path=register&code=JGCKGHWa)       | Trojan协议+IEPL专线，最高1000Mbps，50+节点              |
-| 放心云       |      [官网](https://web1.wowfxy.com/#/register?code=Z0i3YPhk)      | 1000Mbps不限速，全解锁流媒体，3天免费试用                     |
-| 易连VPN     |         [官网](https://easylink.bar/register?code=1oqy2e26)         | 永久无限流量，1000Mbps不限速，解锁流媒体与ChatGPT，3天试用         |
-| 起帆        |         [官网](https://www.qf1.us/#/register?code=ziz13huH)         | 首家支持Hysteria协议，高速8K视频，解锁ChatGPT和流媒体           |
-| Tomcat    |        [官网](https://teacat.cloud/#/register?code=wcln0rZa)        | 12元50GB，性价比选择                                 |
-| 飞兔云       |   [官网](https://xn--9kq10e0y7h.site/index.html?register=eA38wttl)  | 60+国家节点，全中转，高速稳定，解锁流媒体和ChatGPT                |
-| 淘气兔       |     [官网](https://www.taoqitu.me/index.html?register=1ab3e6wq)     | 全中转线路，4K秒开，解锁流媒体/ChatGPT                      |
-| FreeCloud |           [官网](https://asus.im/#/register?code=gzE3PgDa)          | 按流量计费不限时，解锁流媒体                                |
-| FSCloud   |      [官网](https://dash.996cloud.top/#/register?code=14lShPOs)     | 1元100G，超高性价比                                  |
-| 烤肠云       |     [官网](https://reborn.kaochang.ltd/#/register?code=WE8qrNPG)    | 1元2G测试套餐                                      |
-| M78星云     |        [官网](https://m78star.cloud/#/register?code=MLBEu8Zi)       | 高端IEPL/IPLC线路，赠送Emby，解锁流媒体与ChatGPT            |
-| OKCLOUD机场 |        [官网](https://okokcloud.top/#/register?code=vZRXNDss)       | 稳定高速SS/SSR节点，7天试用，解锁Netflix/HBO等              |
-| 魔戒        |         [官网](https://mojie.info/#/register?code=vv0sB50W)         | 性价比高，Trojan和Vmess协议，流量包不限时                    |
-| 尼尔云       |        [官网](https://niercloud.com/#/register?code=rmfG8Tfl)       | ¥15/月，115GB流量                                 |
-| 青云梯机场     |     [官网](https://qytaffcc01.qytaff.pro/register?aff=3kRr38Lo)     | 支持解锁Netflix、Disney+、ChatGPT，覆盖多国节点            |
-| 飞天猪       |  [官网](https://ftzaffcom01.fliggyaff.xyz/#/register?code=33L67N5N) | Trojan协议，IEPL专线，3000Mbps，支持流媒体/ChatGPT        |
-| v2lnk     |  [官网](https://ftzaffcom01.fliggyaff.xyz/#/register?code=33L67N5N) | 免费试用，一键连接，解锁GPT                               |
-| NiceDuck  |        [官网](https://my.niceduck.io/register?code=b5QXpg3C)        | 高SLA，支持流媒体/ChatGPT，赠送3家Emby资源                 |
-| Hostbrr   |        [官网](https://my.hostbrr.com/order/forms/a/NDc5NA==)        | 大硬盘存储VPS，Hetzner德国机房                          |
-| BuyVM     |        [官网](https://my.hostbrr.com/order/forms/a/NDc5NA==)        | 高性价比VPS，机房覆盖卢森堡/美国多个城市                        |
-| RackBerd  |           [官网](https://my.racknerd.com/aff.php?aff=6211)          | VPS主机，7个美国机房可选，成立于2019年                       |
-
-<a id="交易所"></a>
-### 交易所提币或者是购买USDT、币圈撸空投
-**❗❗️️❗一旦注册完成就不再会有永久减免的机会，注册时务必使用邀请码❗️❗️❗️**
-
-**❗❗️️❗别用乱用网上的钱包接收款项，只有交易所里面的钱才不存在黑钱黑U❗️❗️❗️**
-| 名字     | 链接 | 功能描述     |
-| :---        |    :----:   |          :--- |
-| 币安    |   [https://www.binance.com](https://accounts.binance.com/zh-CN/register?ref=FANXIAN)   | 邀请码：**FANXIAN**，币安交易所(持有bnb减免40%手续费)币安最近Alpha刷积分活动，空投每个月基本都可以领上万块，感兴趣可以看看[币安刷Alpha积分视频教程](https://www.youtube.com/results?search_query=%E5%B8%81%E5%AE%89alpha)|
-| 欧易OKX    |   [https://www.okx.com](https://www.okx.com/zh-hans/join/50253981)   |      欧易交易所(减免30%手续费)邀请码：**50253981** ，OKX Boost(20%减免手续费)邀请码：**ZHUANMI**|
-| ByBit    |   [https://www.bybit.com](https://www.bybit.com/invite?ref=66QLX94)   |      ByBit交易所(减免30%手续费)邀请码：**66QLX94**|
-| Bitget    |   [https://www.bitget.com](https://www.bitget.com/zh-CN/referral/register?clacCode=QR4A7MPY)   |      Bitget交易所(减免40%手续费)邀请码：**4BUM7GXX**|
-| Gate.io    |   [https://www.gatesee.com](https://www.gatenode.xyz/share/USDTOKOK)   |     Gate.io交易所(减免40%手续费)邀请码：**USDTOKOK**|
-| 火币    |   [https://www.htx.com](https://www.htx.com.am/invite/zh-cn/1f?invite_code=xpi6a223)   |      火币交易所(减免30%手续费)邀请码：**xpi6a223**|
-| 抹茶    |   [https://www.mexc.co](https://promote.mexc.com/r/wIE7fPvG)   |      抹茶交易所(减免40%手续费)邀请码：**wIE7fPvG**|
-
-![](https://imgur.com/MlRDjeU.png)
-
-<a id="机器人搭建"></a>
-### 机器人搭建有需要联系:[@tgxiunv](https://t.me/tgxiunv)
-| 项目                                       | 说明                                              | 价格            |
-| ------------------------------------------ | ------------------------------------------------- | --------------- |
-|接机器人定制开发|自行联系：[@tgxiunv](https://t.me/tgxiunv)|只接小功能机器人项目开发，大型项目勿扰|
-| **免费频道搬运机器人** | [@xnby08bot](https://t.me/xnby08bot) | 频道搬运、备份、模仿 → [教程](https://www.youtube.com/watch?v=rV6vIMFTAPA) · 支持自定义广告按钮 [通知群](https://t.me/xiunvyewu)|
-| **频道监听转发机器人**   | 可以监听别的频道更新自动同步到你的频道，测底解放双手，监听没有数量限制，[演示视频](https://www.youtube.com/watch?v=pqfTzfCFgxg) | 100U/[@tgxiunv](https://t.me/tgxiunv) [通知群](https://t.me/xiunvyewu) |
-| **关键字听转机器人**   | 可以监听账号所有群组频道会话，检测到关键字立马机器人通知，点击可以跳转会话，[演示视频](https://www.youtube.com/watch?v=dB6d0IU5M9I)| 200U/[@tgxiunv](https://t.me/tgxiunv) [通知群](https://t.me/xiunvyewu)|
-| 修女频道搬运                                | 搬运整个频道10U，自行联系：[@tgxiunv](https://t.me/tgxiunv) | 10U   |
-| 自动按钮机器人                                | 轻松给频道帖子加按钮广告[@xiunvanniu1bot](https://t.me/xiunvanniu1bot)，使用教程：[视频教程](https://www.youtube.com/watch?v=Wa0DL3Lj1Hs)     |    50U          |
-| 消息提取机器人(破解私密频道无法下载保存转发神器)                                | 提供源码及搭建服务         | 50U             |
-| 直播录制软件      | [软件安装教程](https://www.bilibili.com/video/BV1XqHkzCEpN/) | 可实现自动录制全网直播，自动投稿到B站上,不会可以找我帮搭建¥300           |
-| 波场靓号生成器(8a、9a、10a等豹子顺子靓号)                         | 电脑有显卡直接跑，跑出来的速度看显卡 | 100U            |
-| 自动转发频道机器人(涨粉神器)                          | 自动监听搬运别人频道内容,提供源码及搭建服务[@tgxiunv](https://t.me/tgxiunv) | 100U            |
-| 自动转发频道机器人（文末自定义文案）       | 自动搬运别人频道内容并可自定义文案，效果查看：[@alidriver4k](https://t.me/alidriver4k) | 140U            |
-| 频道导航网站      | 效果查看：[tg10000.com](https://tg10000.com) | ¥200    [搭建教程](https://www.bilibili.com/video/BV13b5izgE28)            |
-| 独角数卡网站      | 效果查看：[shop.tg10000.com](https://shop.tg10000.com) | 单网站:¥150，网站+对接支付:¥300或40U，请准备服务器和域名           |
-| 彩虹群发、强拉、炒群破解版(送便宜号商地址)                 |[官网地址](https://qunfaqi.github.io),使用教程:[视频教程](https://www.youtube.com/watch?v=t09ZIz3k-i4),自助购买: [https://faka.tg10000.com/item/15#buy](https://faka.tg10000.com/item/15#buy)   | ¥199         |
-<div style="display: flex; justify-content: space-between;">
-  <img src="https://i.imgur.com/9E65XRH.png" alt="彩虹群发器破解版免费" style="width: 30%;"/>
-  <img src="https://i.imgur.com/9MxAREe.png" alt="彩虹群发器破解版" style="width: 30%;"/>
-  <img src="https://i.imgur.com/o32jV8y.png" alt="彩虹群发电报神器" style="width: 30%;"/>
-</div>
-
-
 <a id="ios限制群教程"></a>
-## Telegram iOS 苹果版 官方原生客户端进入限制群 (开车群) 的方法
+## Telegram iOS 苹果版 官方原生客户端进入限制群 (开车群18R) 的方法
 ![](https://i.imgur.com/Ba6epuD.png)
 
 1、三个方式开启:
@@ -214,14 +106,8 @@ Telegram 汉化，解除 +86 限制和 IOS 进屏蔽群以及账号注销等教�
 - [TelegramX 官方下载](https://play.google.com/store/apps/details?id=org.thunderdog.challegram)
 - [TelegramX 安卓下载（免 Google Play）](https://telegram-x.cn.uptodown.com/android)
 
-### 3. 接码平台
-
-- [SMS 接码平台](https://sms-activate.guru/?ref=2695392)
-
-### 4. Giffgaff 手机卡
-
 <a id="telegram-api"></a>
-### Telegram API申请(申请不了的话，实测可以换[闪连VPN](https://lightningxvpn.com/download?inviteCode=55151480)，日本的东京-6可申请成功)
+Telegram API申请(申请不了的话，实测可以换[闪连VPN](https://lightningxvpn.com/download?inviteCode=55151480)，日本的东京-6可申请成功)
 
 闪连vpn成功申请演示视频:[https://youtu.be/tsa3P5uDYS4](https://youtu.be/tsa3P5uDYS4)
 
@@ -287,17 +173,10 @@ api-id: 94575
 api-hash: a3406de8d171bb422bb6ddf3bbd800e2
 ```
 
-<a id="telegram钱包"></a>
-### Telegram钱包|虚拟信用卡
-| 名字     | 链接 | 功能描述     |
-| :---        |    :----:   |          :--- |
-| wallet       |   [@wallet](https://t.me/wallet)  | Telegram官方钱包，支持比特币、USDT和TON的应用内支付|
-| okpay      | [@OkayPayBot](https://t.me/OkayPayBot?start=creditCardInvite--7202424896)       |可用于店租（Amazon、Shopify、Shope等）、广告（Facebook、Google等）、云服务、游戏、开发者应用、海淘购物等全场景支付。|
-
 <a id="常用机器人"></a>
 ### 常用机器人
 
-🔥Telegram专门的机器人合集🔥：[https://github.com/itgoyo/TelegramBot](https://github.com/itgoyo/TelegramBot)
+Telegram专门的机器人合集：[https://github.com/itgoyo/TelegramBot](https://github.com/itgoyo/TelegramBot)
 
 
 #### 联系 Telegram 官方/客服:
@@ -369,7 +248,6 @@ I am requesting for removal of account limitations.
 
 | 名字                  | 链接                                                                 | 功能描述                                   |
 | :-------------------- | :------------------------------------------------------------------: | :---------------------------------------- |
-| **AI去👚机器人** | [@Xai1314bot](https://t.me/Xai1314bot?start=NJOTH8D6MF7PYIL8) | AI 换装/换脸/视频换脸，一键生成 |
 | nmBot                 | [@nmnmfunbot](https://t.me/nmnmfunbot/)                             | 柠动聊天，好戏连篇(简称尼玛机器人)         |
 | Group Help            | [@GroupHelpBot](https://t.me/GroupHelpBot/)                         | 轻松管理你的群组                           |
 | Rose                  | [@MissRose_bot](https://t.me/MissRose_bot/)                         | 实用的Telegram群组管理机器人               |
@@ -377,7 +255,7 @@ I am requesting for removal of account limitations.
 | Policr Mini           | [@policr_mini_bot](https://t.me/policr_mini_bot/)                   | 功能简化、全新设计的Policr迷你版           |
 | 呆呆兽                | [@KeDuckBot](https://t.me/KeDuckBot/)                               | 呆呆兽群管机器人                           |
 | 方丈机器人            | [@fangzhang_bot](https://t.me/fangzhang_bot/)                       | 方丈群组管理机器人                         |
-| 阿福                  | [@afoolrobot](https://t.me/afoolrobot/)                             | 阿福支持克隆，自动回复，广告过滤等         |
+| 阿福                  | [@afoolGroupBot](https://t.me/afoolGroupBot/)                             | 阿福支持克隆，自动回复，广告过滤等         |
 | Telegram Watchdog     | [@WatchdogVerifyBot](https://t.me/WatchdogVerifyBot/)               | 看门狗机器人，提供入群验证                 |
 | 反频道马甲Bot         | [@AntiChannelSpammersBot](https://t.me/AntiChannelSpammersBot/)     | 自动删除群成员以频道身份发送的消息         |
 | NoAdsBot              | [@autodeletead_bot](https://t.me/autodeletead_bot/)                 | 自动删除群组中的广告消息                   |
@@ -405,8 +283,7 @@ I am requesting for removal of account limitations.
 #### TG中文群组索引机器人bot
 | 名字     | 链接 | 功能描述     |
 | :---        |    :----:   |          :--- |
-|SOSO|[@soso](https://t.me/sosoo?start=a_7202424896)|群组搜索机器人🔍，然后BOT提供关键词相关群组的机器人。可以拉到群组使用。|
-| 极搜JiSou     | [@jisou](https://t.me/jisou2bot?start=a_7202424896)  | 群组搜索机器人🔍，然后BOT提供关键词相关群组的机器人。可以拉到群组使用。  |
+|SOSO|[@soso](https://t.me/sosoo?start=a_7202424896)|群组搜索机器人，然后BOT提供关键词相关群组的机器人。可以拉到群组使用。|
 | ikuaiso     | [@ikuaisobot](https://t.me/ikuaisobot?start=)  | 帮你找到有趣的群、频道、视频、音乐、电影、新闻！ |
 | aiso搜索机器人     | [@aiso](https://t.me/aiso?start=telegram_7202424896)  | 查找群组、频道、影视、音乐或机器人。  |
 | 神马索引机器人      | [@smss](https://t.me/smss?start=spread_7202424896)       | 神马索引机器人，可以通过关键词查找  |
@@ -433,11 +310,9 @@ I am requesting for removal of account limitations.
 | 验证机器人      | [@group_confirmation_bot](https://t.me/group_confirmation_bot)       | 验证机器人，四个汉字验证码  |
 | 加群验证,杀广告   | [@tgcnjoincaptchabot](https://t.me/tgcnjoincaptchabot)        | 加群验证,杀广告      |
 | reCAPTCHA 验证码      | [@TGreCAPTCHABot](https://t.me/TGreCAPTCHABot)       | 给 Telegram 群组用的 reCAPTCHA 验证码  |
-| 加群验证码      | [@jqs7zweibot](https://t.me/jqs7zweibot)       | 加群验证码  |
 | 自定义问题加群验证      | [@policr_bot](https://t.me/policr_bot)       | 加群验证,用户可以自定义问题  |
 | 欢迎消息，消息自毁，进群验证      | [@FengDoorBot](https://t.me/FengDoorBot)       | 欢迎消息，消息自毁，进群验证  |
 | 进群验证问题   | [@orgrobot](https://t.me/orgrobot)        | 进群验证问题,群管可自定义验证问题,以后可能收费      |
-| 谷歌人机验证      | [@fuckuspambot](https://t.me/fuckuspambot)       | 过滤机器人已经支持入群的时候使用谷歌人机验证了。  |
 | 入群验证bot      | [@shieldy_bot](https://t.me/shieldy_bot)       | 入群验证bot  |
 | 加减法运算入群验证   | [@toorucaptchabot](https://t.me/toorucaptchabot)        | 一个简单的加减法运算入群验证机器人      |
 
@@ -446,7 +321,6 @@ I am requesting for removal of account limitations.
 | :---        |    :----:   |          :--- |
 | 欢迎机器人      | [@RealApolloBot](https://t.me/RealApolloBot)       | 欢迎机器人  |
 | 欢迎机器人      | [@WTFisBot](https://t.me/WTFisBot)       | 欢迎机器人  |
-| 欢迎机器人   | [@jh0ker_welcomebot](https://t.me/jh0ker_welcomebot)        | 欢迎机器人      |
 
 #### 广告拦截
 | 名字     | 链接 | 功能描述     |
@@ -484,7 +358,6 @@ I am requesting for removal of account limitations.
 | 支持多个平台下载   | [@icbcbot](https://t.me/icbcbot)             | 支持抖音、TikTok、推特、Ins、微博等平台下载 |
 | 妙妙小工具 Beta    | [@GLBetabot](https://t.me/GLBetabot)          | 支持多个平台和网站的下载功能，详细功能见官网 |
 | 多平台下载工具     | [@download_it_bot](https://t.me/download_it_bot) | 支持大多数网站下载                       |
-| 推特视频下载       | [@twitter_loli_bot](https://t.me/twitter_loli_bot) | 推特视频下载，速度快                     |
 | Reddit下载器       | [@reddit_download_bot](https://t.me/reddit_download_bot) | Reddit视频下载器                        |
 | 多平台下载工具集   | [@MultiSaverXbot](https://t.me/MultiSaverXbot) | 多个链接支持国外下载网站                |
 | B站视频下载       | [@bilifeedbot](https://t.me/bilifeedbot)     | B站下载                                 |
@@ -494,7 +367,8 @@ I am requesting for removal of account limitations.
 #### 其他有趣机器人
 | 名字     | 链接 | 功能描述     |
 | :---        |    :----:   |          :--- |
-|  AI去衣👚机器人  | [@Xai1314bot](https://t.me/Xai1314bot?start=U0HSDEJM1525Y3AF)       | 黑科技ai智能机器人，一键去衣换装换脸/视频换脸采用最新ai模型无需建模|
+|  AI去衣机器人  | [@Xai1314bot](https://t.me/Xai1314bot?start=U0HSDEJM1525Y3AF)       | 黑科技ai智能机器人，一键去衣换装换脸/视频换脸采用最新ai模型无需建模|
+|  libot  | [@libot](https://telegram.me/libot?start=6294881820)       | 游戏娱乐平台|
 | 创建自己的机器人      | [@BotFather](https://t.me/BotFather)       |可以创建和管理专属机器人的地方，开发者会获得一个API令牌，用于控制机器人并接入Telegram API  |
 | 群管理机器人      | [@nmnmfunbot](https://t.me/nmnmfunbot)       |中文用户使用最多的群管理机器人，几乎什么功能都有  |
 | 群管理机器人      | [@GroupHelpBot](https://t.me/GroupHelpBot)       |根据自己群组的需要设定一系列的自动化内容，如欢迎语、跳转到社媒账号或独立站、删除信息、警告用户等  |
@@ -508,7 +382,6 @@ I am requesting for removal of account limitations.
 | 广告杀手   | [@GuangGaoShaShouBot](https://t.me/GuangGaoShaShouBot)        | 本机器人专业封杀中文广告内容以及广告号 |
 |  ID查询机器人  | [@username_to_id_bot](https://t.me/username_to_id_bot)        | 查询用户ID、频道ID、群组ID |
 |  ID查询机器人  | [@nminfobot](https://t.me/nminfobot)        | 转发一条聊天信息给我，快速查询对方 ID|
-|  短信轰炸机器人  | [@Carll_Bomb_bot](https://t.me/Carll_Bomb_bot?start=7439567495)        | 短信轰炸机器人，这你爱的人送上“祝福”。让你爱的人，“夜不能寐”|
 |  区块链助手  | [@QueryTokenBot](https://t.me/QueryTokenBot?start=invite_7439567495)        | 用来监听钱包余额变化，防骗必备神器|
 | Dictionary bot      | [@dicbot](https://t.me/dicbot)       | Dictionary bot that gives definitions of words.  |
 | Chatbot      | [@strangybot](https://t.me/strangybot)       | A chatbot that you can talk to.  |
@@ -529,7 +402,6 @@ I am requesting for removal of account limitations.
 | 发言频率限制   | [@freqrobot](https://t.me/freqrobot)        | 限制群员发言频率      |
 | 广告终结者      | [@adzhongjiezhe_bot](https://t.me/adzhongjiezhe_bot)       | 广告终结者,通过设置关键字来删除违规消息  |
 | 禁止关联频道置顶      | [@DiscussUnpinBot](https://t.me/DiscussUnpinBot)       | 禁止关联频道群置顶  |
-| 自动删除exe、scr、com、cpl后缀的文件   | [@noexebot](https://t.me/noexebot)        | 自动删除exe、scr、com、cpl后缀的文件      |
 | 删除进群24小时新人转发,图片等信息      | [@daysandbox_bot](https://t.me/daysandbox_bot)       | 删除进群24小时新人转发,图片等信息  |
 | 删除特定类型的信息   | [@watchdog_robot](https://t.me/watchdog_robot)        | 删除特定类型的信息,例如链接,贴纸,图片,语音信息,文件等等      |
 | 删除阿拉伯语和波斯语信息      | [@noarab_bot](https://t.me/noarab_bot)       | 删除阿拉伯语和波斯语信息  |
@@ -543,7 +415,6 @@ I am requesting for removal of account limitations.
 | IMDb查电影信息   | [@imdb](https://t.me/imdb)        | IMDb查电影信息      |
 | URL转TG档案      | [@uploadbot](https://t.me/uploadbot)       | 神奇的普通URL網址轉TG檔案，单个文件限制500M,每天限制1GB。如果想更多空間可以買VIP  |
 | 提供工作机会      | [@jobs_bot](https://t.me/jobs_bot)       | telegram官方提供工作机会  |
-| 临时邮箱机器人      | [@sms24_me](https://t.me/sms24_me)       | 提供电话号码用于接收短信  |
 | 群组管理      | [http://teleme.io](http://teleme.io)       | TeleMe 是一款功能强大又方便好用的 Telegram 社群管理 Bot 机器人,收费,有免费额度  |
 | 搜索机器人      | [@SearcheeBot](https://t.me/SearcheeBot)       | TG频道搜索机器人  |
 | bot搜索   | [@BotListBot](https://t.me/BotListBot)        | bot搜索      |
@@ -562,34 +433,26 @@ I am requesting for removal of account limitations.
 | 名称 | 频道ID | 简介 |
 |-------|--------|------|
 | 币圈日报 | https://t.me/bidaily | 币圈日报-每日最前沿的币圈新闻资讯 |
-| 撸空投💰币圈💰Web3💰财务自由 | https://t.me/tglukongtou | 分享最新前沿的空投资讯，奔向财务自由之路 |
-| 加密货币交流群 | https://t.me/jmhbgroup | 一起讨论加密货币，奔向财务自由之路 |
-| 金十数据 闪电资讯⚡️ | https://t.me/jin10shandian | 金十数据资讯推送 |
+| 撸空投币圈Web3财务自由 | https://t.me/tglukongtou | 分享最新前沿的空投资讯，奔向财务自由之路 |
+| 金十数据 闪电资讯 | https://t.me/jin10shandian | 金十数据资讯推送 |
 | 币安官方中文群 | https://t.me/BinanceChinese | 币安官方中文TG群 |
 | 欧易OKX官方中文群 | https://t.me/OKXGroup_CN | 本群为唯一官方指定中文社群 |
 | BlockBeats律动 | https://t.me/blockbeats_news| BlockBeats-专业的区块链研究... |
-| 币世界快讯【区块链】 | https://t.me/NewsCoinSpace | 区块链 币世界快讯 |
 | 吴说区块链 新闻与深度 | https://t.me/wublock | 提供专业可信的行业新闻与优... |
 | 币圈财经新闻 | https://t.me/Btc_789 | 【CoinNews社群导航】@coinne... |
 | 币圈动态 | https://t.me/biquan321 | 讨论群组；https://t.me/biqu... |
 | Web3汇总-币价/NFT/空投 | https://t.me/newsforbitcoin | Web3 讨论群————https://t.me... |
 | 币克社快讯 | https://t.me/BI_KE1 | https://t.me/joinchat/8aSLb... |
-| Crypto News & Tech Updates | https://t.me/Crypto_News_and_Tech_Updates | '#1 Source For Crypto Educat...' |
-| Financial News And Report | https://t.me/financialnews666 | 平时主要发国内外宏观策略 固... |
+| Crypto News & Tech Updates | https://t.me/Crypto_News_and_Tech_Updates | #1 Source For Crypto Educat... |
 | Business & Finance News USA Edition | https://t.me/news_finance | The source for business new... |
 | 财经慢报 | https://t.me/Financial_Express | 附属群组 @Financial_Express... |
-| ⚡️ 7×24投资快讯 | https://t.me/golden_wind_news | 24 小时投资相关的快讯 |
-| 美卡交流 | https://t.me/joinchat/KieX1xUIH-3W8s_hYPUyXg | 群内骂脏话、聊政治、黑产、... |
-| 跨境支付知多少 | https://t.me/+Vfd5p3CJEcPwafnb | 本群是专业走资群。谈论政治... |
+|  7×24投资快讯 | https://t.me/golden_wind_news | 24 小时投资相关的快讯 |
 | TangTalk官方小喇叭 | https://t.me/tangtalknews | TangTalk官方小喇叭，欢迎关注 |
-| 85.60×53.98卡粉订阅/提醒 | https://t.me/DocOfCard | 85.60×53.98卡粉群：@DocOfCa... |
-| 走资世界🅥news | https://t.me/banktoworldnews | 私聊都是骗子！ 涉及黄、黑... |
+| 走资世界news | https://t.me/banktoworldnews | 私聊都是骗子！ 涉及黄、黑... |
 | 数字货币安全出入金交流 | https://t.me/joinchat/AYS860xmKnoyZWRk | 本群主要讨论数字货币安全出... |
 | 无卡不欢订阅频道 | https://t.me/cardfans | 本頻道为无卡不欢订阅频道，... |
-| 无卡不欢交流群 | https://t.me/cardfansgroup | 今天睡地板，明天当老板！加... |
 | 逍遥跨境 | https://t.me/xiaoyaoxi | 讨论群：https://t.me/sugarf... |
 | 銀行開戶\|美股投資\| | https://t.me/sugarforex | 订阅频道：https://t.me/xiao... |
-| Trading e-Book Room | https://t.me/tradingbookroom | Telegram's N°1 Trader's Lib... |
 | 韭菜重生之旅 | https://t.me/CaiRebirth | 5 年多美股投资者，10 年多的... |
 | 小熊猫的交易之路 | https://t.me/redPandaStock | 本频道用于吹水和讨论今晚吃... |
 | 美股频道 Stock USA | https://t.me/mgstock | Discuss and Research Stocks... |
@@ -599,77 +462,76 @@ I am requesting for removal of account limitations.
 
 | 名称 | 频道ID | 简介 |
 |-------|--------|------|
-|🦞OpenClaw小龙虾养殖基地|https://t.me/openclaw_chat|全网最大的openclaw讨论群|
+|OpenClaw小龙虾养殖基地|https://t.me/openclaw_chat|全网最大的openclaw讨论群|
 |Claude Code中文社区|https://t.me/claudecode_cn|全网最大的Claude Code中文社区|
-| 👸大漂亮的小夥伴們（唯一群！嚴打廣告，大漂亮不會主動DM各位小夥伴） | https://t.me/giantcutie6688 | 大漂亮唯一tg群，有冒牌社區，大家仔細辨別。群內非官方🔗連結請慎點！ 你在元宇宙世界裡的第一個好�... |
-| NewlearnerのIT社群 | https://t.me/NewlearnerGroup | 【注意】加群需经管理同意，完善头像、昵称、简介更容易通过 Main Topics：以 IT 话题为主，包括但不局限�... |
-| 科技圈🎗の 茶馆 | https://t.me/zaihuachat | 【莫談國事】 • 禁止推广/黑产/刷屏/色情/NSFW • 禁止黄赌毒/宗教/政治/键政 • 禁止撕逼/人身攻击/阴阳�... |
-| 科技圈🎗の 茶馆 | https://t.me/GoogleFans | 【莫談國事】 • 禁止推广/黑产/刷屏/色情/NSFW • 禁止黄赌毒/宗教/政治/键政 • 禁止撕逼/人身攻击/阴阳�... |
+| 大漂亮的小夥伴們（唯一群！嚴打廣告，大漂亮不會主動DM各位小夥伴） | https://t.me/giantcutie6688 | 大漂亮唯一tg群，有冒牌社區，大家仔細辨別。群內非官方連結請慎點！ 你在元宇宙世界裡的第一個好... |
+| NewlearnerのIT社群 | https://t.me/NewlearnerGroup | 【注意】加群需经管理同意，完善头像、昵称、简介更容易通过 Main Topics：以 IT 话题为主，包括但不局限... |
+| 科技圈の 茶馆 | https://t.me/zaihuachat | 【莫談國事】 • 禁止推广/黑产/刷屏/色情/NSFW • 禁止黄赌毒/宗教/政治/键政 • 禁止撕逼/人身攻击/阴阳... |
+| 科技圈の 茶馆 | https://t.me/GoogleFans | 【莫談國事】 • 禁止推广/黑产/刷屏/色情/NSFW • 禁止黄赌毒/宗教/政治/键政 • 禁止撕逼/人身攻击/阴阳... |
 | 逗比据地根 | https://t.me/doubi | 无描述 |
 | 中文输入法爱好者群 | https://t.me/IME_zhCN | 无描述 |
 | sspai_group | https://t.me/sspai_group | 无描述 |
 | iBeta 尝鲜派 \| 官方群 | https://t.me/ibetame | iBeta 尝鲜派（BetaHub.cn）的官方群组。欢迎大家关注 @ibeta_channel |
-| 🍳 库克的后厨 🍤 | https://t.me/OnlineAppleUserGroup |  Online Apple User Group ⚠️ 如果您被错误封禁，请联系 @cook_kitchen_chef_bot 本群组由 Apple 员工、极客、开发�... |
-| 🎣 科技无国界 🤼‍♂️ | https://t.me/LifeAnaTech | 科技无国界，人生不是戏。 🚫 禁止私发广告 🚫 禁止违规违法信息 置顶必看：https//t.me/o1xinsight/783 主理�... |
-| 赚客吧 有奖一起赚 | https://t.me/zuanke8 | 全网电商平台，优惠促销打折海淘BUG价活动线报，各大支付APP支付活动折扣及时推送，京东、苏宁、淘宝�... |
+|  库克的后厨  | https://t.me/OnlineAppleUserGroup |  Online Apple User Group  如果您被错误封禁，请联系 @cook_kitchen_chef_bot 本群组由 Apple 员工、极客、开发... |
+|  科技无国界  | https://t.me/LifeAnaTech | 科技无国界，人生不是戏。  禁止私发广告  禁止违规违法信息 置顶必看：https//t.me/o1xinsight/783 主理... |
+| 赚客吧 有奖一起赚 | https://t.me/zuanke8 | 全网电商平台，优惠促销打折海淘BUG价活动线报，各大支付APP支付活动折扣及时推送，京东、苏宁、淘宝... |
 | Apple Watch 大集合 | https://t.me/apple_watch | Apple Watch 用户群 |
 | Apple TV | https://t.me/AppleTVPlus | Apple TV 用户交流群 |
 | Apple Arcade CN | https://t.me/applearcadecn | Apple Arcade中文交流群，欢迎各位Apple Arcade爱好使用者加入，本群可提供家庭组车位共享。 |
-|  Apple 用户社群 | https://t.me/appleusergroup_tg | 探讨 Apple 硬件、软件产品，包括新闻、谣言、意见和分析及相关问题解答。 👽Reddit 社群：reddit.com/r/appleu... |
-| TVBox | https://t.me/TVbox888 | Tvbox \| 猫影视TV \| 网络接口 只做一件事，解放你的电视。 配置在群组👉 @maoyingshi |
-| 三星手机交流 | https://t.me/samsung_cn | 三星手机搞机群.欢迎来搞机. ⚠️禁止血腥暴力、色情、赌博、广告, 禁止政治讨论撕逼，违者直接封禁！... |
-| 智能手机讨论组📱 | https://t.me/M_Phone | 智能手机讨论组，主要讨论各种手机，禁止买卖手机。加群有加减法问题验证，防止广告机器人，请正确�... |
+|  Apple 用户社群 | https://t.me/appleusergroup_tg | 探讨 Apple 硬件、软件产品，包括新闻、谣言、意见和分析及相关问题解答。 Reddit 社群：reddit.com/r/appleu... |
+| TVBox | https://t.me/TVbox888 | Tvbox \| 猫影视TV \| 网络接口 只做一件事，解放你的电视。 配置在群组 @maoyingshi |
+| 三星手机交流 | https://t.me/samsung_cn | 三星手机搞机群.欢迎来搞机. 禁止血腥暴力、色情、赌博、广告, 禁止政治讨论撕逼，违者直接封禁！... |
+| 智能手机讨论组 | https://t.me/M_Phone | 智能手机讨论组，主要讨论各种手机，禁止买卖手机。加群有加减法问题验证，防止广告机器人，请正确... |
 | 小米玩机交流群 | https://t.me/xiaomi6666 | 频道： @MiResources 群聊禁色情、辱骂、广告、外挂、黑产！ 买机注意： 1、去官网看参数，测评不建议看送... |
 | 飞享一刻｜频道 | https://t.me/w37fhy | 【加入讨论群：https//t.me/fhyw37】同时欢迎访问官网：https//w37fhy.cn，获得更多资源分享及最新福利资讯！ |
 | mini club | https://t.me/Orz_mini | mini频道：https//t.me/Orzmini |
-| 手机里有一款开放世界手游 | https://t.me/Orz_zayu | 💡已开放 🚫禁止广告、键政、对线、乞讨、肛交。 音乐频道 @ZAYU_music 一个好朋友的频道 @pingrangTV |
+| 手机里有一款开放世界手游 | https://t.me/Orz_zayu | 已开放 禁止广告、键政、对线、乞讨、肛交。 音乐频道 @ZAYU_music 一个好朋友的频道 @pingrangTV |
 | Rust 众 | https://t.me/rust_zh | 本频道是 Rust（编程语言）中文讨论群的入口 |
-| 东京IT技术者交流群 | https://t.me/TokyoIT | ❴TokyoIT讨论组❵ 畅所欲言 滔滔不绝 【禁止發布準則】🈲️色情、🈲️广告、🈲️黑产、🈲️推广群链... |
+| 东京IT技术者交流群 | https://t.me/TokyoIT | ❴TokyoIT讨论组❵ 畅所欲言 滔滔不绝 【禁止發布準則】色情、广告、黑产、推广群链... |
 | PixelExperience - Official chat | https://t.me/pixelexperiencechat | Welcome to PixelExperience official chat Group rules ? Type /rules Website get.pixelexperience.org Twitter twitter.com/PixelExpRom Github gi... |
-| GIF 群聚地 | https://t.me/GIFgroupTW | 「血腥」「R-18」與「簡體」為禁發項目，動圖屬性交由管理群判定；灰色地帶管理群持保留解釋權力，勿�... |
-| 貼圖群 - 進群閱置頂 Sticker Group Taiwan | https://t.me/StickerGroup | 🥇新手教學 @StartzeroTG 🥈本群規定 telegra.ph/Sticker-Group-Rule-03-22 🥉本群連結 t.me/StickerGroup |
+| GIF 群聚地 | https://t.me/GIFgroupTW | 灰色地帶管理群持保留解釋權力|
+| 貼圖群 - 進群閱置頂 Sticker Group Taiwan | https://t.me/StickerGroup | 新手教學 @StartzeroTG 本群規定 telegra.ph/Sticker-Group-Rule-03-22 本群連結 t.me/StickerGroup |
 | V2EX后花园 v2.0 | https://t.me/goV2EX | 纯净版V2群：谢绝政治话题讨论，专注技术和侃大山。 常年踢不活跃用户，误封申诉 @nekobenben |
 | V2EX 交流群 | https://t.me/V2EXPro | 程序员、分享创造、问与答 |
-| Appinn Talk 💧 | https://t.me/appinn | 小众软件 appinn.com 本群链接： https//t.me/appinn 新消息频道： https//t.me/appinnfeed 公开群，禁开漏点车； 禁止�... |
-| BDD@Tech | https://t.me/bigdongdongGroup | 🚫禁止任何政治内容&NSFW内容&攻击辱骂他人的行为将永久移至小黑屋 🔰管理员有权在任何时候无理由以�... |
-| YouTube—ImShuker | https://t.me/shukerz | ⚠️⚠️⚠️进群请先看⚠️⚠️⚠️ 群内禁止发送色情图片、视频、链接 禁止讨论政治 理性发言，禁�... |
-| Notion 中文社区 | https://t.me/Notionso | 💡 以 Notion 为主，围绕 Notion 效率工具、经验为辅。核心围绕提升个人生活、工作效率来进行讨论。 - 申�... |
-| 电报人:对事不对人，不得贬低群员 | https://t.me/three001 | 群宗旨信息分享,了解世界,强大自己 群规则 1.不可攻击群员，不能水群 2.多研究问题，少谈主义 3.多分享�... |
+| Appinn Talk  | https://t.me/appinn | 小众软件 appinn.com 本群链接： https//t.me/appinn 新消息频道： https//t.me/appinnfeed 公开群，禁开漏点车； 禁止... |
+| BDD@Tech | https://t.me/bigdongdongGroup | 禁止任何政治内容&NSFW内容&攻击辱骂他人的行为将永久移至小黑屋 管理员有权在任何时候无理由以... |
+| YouTube—ImShuker | https://t.me/shukerz | 进群请先看 群内禁止发送色情图片、视频、链接 禁止讨论政治 理性发言|
+| Notion 中文社区 | https://t.me/Notionso |  以 Notion 为主，围绕 Notion 效率工具、经验为辅。核心围绕提升个人生活、工作效率来进行讨论。 - 申... |
+| 电报人:对事不对人，不得贬低群员 | https://t.me/three001 | 群宗旨信息分享,了解世界,强大自己 群规则 1.不可攻击群员，不能水群 2.多研究问题，少谈主义 3.多分享... |
 | Google Drive 无限容量 | https://t.me/google_drive | 本群提供无限容量 Google Drive 申请方法、大电影小电影电子书无损音乐等资源。 This group provides ways to get unl... |
-| 读舍 - 享受阅读时光 | https://t.me/shufm | 读舍：享受阅读时光，畅谈读书心得 🌍 网站 https//shu.fm 📻 播客：苹果播客｜小宇宙｜Google Podcast｜Spotify... |
-| 写作交流 | https://t.me/writing_discuss | 关键词：阅读 写作 交流 如果给你寄一本书， 我不会寄给你诗歌 ， 我要给你一本关于植物，关于庄稼的 �... |
-| iGame 游戏交流群 | https://t.me/gamecn | 天下玩家是一家。这里是游戏爱好者的交流群，讨论游戏限于： * PC游戏(Steam)，核心向游戏和独立游戏 * �... |
+| 读舍 - 享受阅读时光 | https://t.me/shufm | 读舍：享受阅读时光，畅谈读书心得  网站 https//shu.fm  播客：苹果播客｜小宇宙｜Google Podcast｜Spotify... |
+| 写作交流 | https://t.me/writing_discuss | 关键词：阅读 写作 交流 如果给你寄一本书， 我不会寄给你诗歌 ， 我要给你一本关于植物，关于庄稼的 ... |
+| iGame 游戏交流群 | https://t.me/gamecn | 天下玩家是一家。这里是游戏爱好者的交流群，讨论游戏限于： * PC游戏(Steam)，核心向游戏和独立游戏 * ... |
 | 电影爱好者交流 | https://t.me/Moviemarket_group | 电影爱好者 https//t.me/MovieAnywhere |
 | Terminus 终点站 <有问题看置顶和wiki\|注册时间请关注频道> | https://t.me/EmbyPublic | 终点站通知 https//t.me/embypub 白嫖指南 https//embywiki.911997.xyz 对Wiki有疑问先看置顶信息！ Wiki打不开的话看 htt... |
 | 编程随想读者群 | https://t.me/programthinkreader | 无描述 |
-| OpenWRT*LEDE/Wireless Routers | https://t.me/OpenWRT_Routers | 这是关于路由器和无线设备的讨论组………………的重生版 请务必明确越高端的硬件可玩性越好的传统\|ω�... |
-| Flippy_Openwrt | https://t.me/openwrt_flippy | Flippy的Openwrt/Armbian固件 进群链接：https//t.me/joinchat/WTWXSt_bMW0xHQZE 有事进群问，别在帖子下面的讨论组里问�... |
-| 安卓手机交流圈 | https://t.me/androidsee | 无描述 |
+| OpenWRT*LEDE/Wireless Routers | https://t.me/OpenWRT_Routers | 这是关于路由器和无线设备的讨论组………………的重生版 请务必明确越高端的硬件可玩性越好的传统\|ω... |
+| Flippy_Openwrt | https://t.me/openwrt_flippy | Flippy的Openwrt/Armbian固件 进群链接：https//t.me/joinchat/WTWXSt_bMW0xHQZE 有事进群问，别在帖子下面的讨论组里问... |
 | Google Fi 交流群 | https://t.me/google_fi | 无描述 |
-| 字谈字畅听众群 | https://t.me/TypeChat | 《字谈字畅》（TypeChat）是全球首家用华语制作的字体排印主题播客，The Type 出品，开播于 2015年9月🎙 |
+| 字谈字畅听众群 | https://t.me/TypeChat | 《字谈字畅》（TypeChat）是全球首家用华语制作的字体排印主题播客，The Type 出品，开播于 2015年9月 |
 | Ruby 中文圈 | https://t.me/rubycn | 无描述 |
 | polyhedron | https://t.me/polyhedron | polyhedron 的自媒體備份。有事請聯繫telegram 的 @ngiamzsjit 或進入我的“半地穴式聊天室”留言（當前鏈接 http... |
 | 骚音世界 | https://t.me/listentotheworld | 來自「」的即時通訊，傳遞音樂、音響和其他任何相關或不相關的事。 The yada yada. |
 | NickTalk | https://t.me/nicktalk | 格物致知，興趣相投，記錄關於政治、科技和人文奇思妙想。 |
-| iOS | https://t.me/iOSdevotee | 1不是不能聊政治，关键这里不是Twitter 结构松散，发的消息别人都被动接受，所以考虑这是一个群，考虑�... |
+| iOS | https://t.me/iOSdevotee | 1不是不能聊政治，关键这里不是Twitter 结构松散，发的消息别人都被动接受，所以考虑这是一个群，考虑... |
 | macOS 交流组 | https://t.me/macoser | Setapp 开车、二手软件交易、使用经验交流 |
-|  iPad 用户社群 | https://t.me/iPadOS | 苹果 iPadOS 操作系统用户社群。 ⭐️App Store 应用推荐：t.me/app_store 💬Apple 社群：t.me/AppleUserGroup_tg 🈲广告... |
+|  iPad 用户社群 | https://t.me/iPadOS | 苹果 iPadOS 操作系统用户社群。 App Store 应用推荐：t.me/app_store Apple 社群：t.me/AppleUserGroup_tg 广告... |
 | 苹果派群组 | https://t.me/iOS1314 | 专注于苹果手机平板电脑、iOS、iPadOS、MacOS系统软件、升级降级、刷机解锁、越狱美化、应用推荐、使用教... |
-| 苹果用户交流群→MacOS/iPadOS/iOS | https://t.me/Balancer996 | ~为了让交流更多效率： - 鼓励有价值的内容、有深度的思考 - 鼓励友善、互相帮助、努力学习的氛围 - 分�... |
+| 苹果用户交流群→MacOS/iPadOS/iOS | https://t.me/Balancer996 | ~为了让交流更多效率： - 鼓励有价值的内容、有深度的思考 - 鼓励友善、互相帮助、努力学习的氛围 - 分... |
 | Synology/黑群晖用户群 | https://t.me/nasfan | 更多教程请访问论坛 https//www.openos.org Signal备用群(防失联) https//signal.group/#CjQKII8GHyope_N-X7unx51u_gJAllYr7W0omdKt6J... |
 | GroupHub Chat | https://t.me/GroupHub_Chat | 广播站 @GroupHub |
 | 中国数字时代-讨论群 | https://t.me/cdtchinese | 中国数字时代：http//cdt.media 官方名片：http//cdt.media 官方推特账号：https//twitter.com/CDTChinese 本站现已开通可... |
-| Google Voice 交流群 | https://t.me/googlevoice | 讨论 Google Voice 号码使用的方法、技巧，以及提供相关服务资讯、商家介绍等 不允许任何推广（仅 GV 允许�... |
-| Google Voice 互拨交流群 | https://t.me/zh_GV | 💚 本群讨论 GV 相关话题，以及互拨保号。 ⚠️ 本群暂不贩卖号码，也禁止任何贩售信息。允许讨论购买... |
-| Google Fans Club 中文 | https://t.me/googlecn | 语言 简体中文/正体中文/繁体中文 語言 簡體中文/正體中文/繁體中文 Language Chinese 发广告者可能会被禁言�... |
+| Google Voice 交流群 | https://t.me/googlevoice | 讨论 Google Voice 号码使用的方法、技巧，以及提供相关服务资讯、商家介绍等 不允许任何推广（仅 GV 允许... |
+| Google Voice 互拨交流群 | https://t.me/zh_GV |  本群讨论 GV 相关话题，以及互拨保号。  本群暂不贩卖号码，也禁止任何贩售信息。允许讨论购买... |
+| Google Fans Club 中文 | https://t.me/googlecn | 语言 简体中文/正体中文/繁体中文 語言 簡體中文/正體中文/繁體中文 Language Chinese 发广告者可能会被禁言... |
 | M-Team Unofficial chat - Chinese | https://t.me/M_Team_Chat | 公吿區 https//t.me/M_Team 疑難雜症請看 https//wiki.m-team.cc/ 站點問題請至 https//ticket.m-team.io 廣告行為說明 https//... |
 | NAS私有云技术交流 | https://t.me/NASteam | 无描述 |
 | 路由器固件玩家群 | https://t.me/sbxsw | 共建国外服务器，速度联系 |
 | Java 编程语言 | https://t.me/Javaer | Java 一种物件导向程式设计编程语言 ，不是 JAV 群（SFW） pin：https//t.me/Javaer/470283 申请入群须经审核，请确... |
-| Android Dev | https://t.me/AndroidDevCn | 仅限 Android 开发话题。请勿闲聊，闲聊请进入下述群。 隔壁群 Android discuss @AndroidDiscuss @AndroidDress 开发闲�... |
-| android Discuss \| 辣鸡谷歌还我甜点 🌶🐓🌾🕊 | https://t.me/AndroidDiscuss | 日常闲聊水 和其他任意讨论瞎扯 少喷政治多发情 消歧义 少>别大量洗版刷屏地 喷>无脑骂负面内容 少喷>�... |
+| Android Dev | https://t.me/AndroidDevCn | 仅限 Android 开发话题。请勿闲聊，闲聊请进入下述群。 隔壁群 Android discuss @AndroidDiscuss @AndroidDress 开发闲... |
+| android Discuss \| 辣鸡谷歌还我甜点  | https://t.me/AndroidDiscuss | 日常闲聊水 和其他任意讨论瞎扯 少喷政治多发情 消歧义 少>别大量洗版刷屏地 喷>无脑骂负面内容 少喷>... |
 | Geeks Chat | https://t.me/geeksChat | Meeting point for Geeks! - Only English is allowed. Rules https//t.me/geeksChat/738834 @GeeksChannel |
-| NS Xbox PS PC游戏闲聊 | https://t.me/NintendoSwitchCN | 我们一起来游戏 本群不欢迎任何广告，专注NS主机、Xbox主机和游戏若干年，欢迎常年在线的朋友加入管理�... |
+| NS Xbox PS PC游戏闲聊 | https://t.me/NintendoSwitchCN | 我们一起来游戏 本群不欢迎任何广告，专注NS主机、Xbox主机和游戏若干年，欢迎常年在线的朋友加入管理... |
 | CoolApk World \| 酷安 | https://t.me/Riocoolapk | 非酷安官方群组 群组日志 @CWLOG 群组规定 https//t.me/c/1247493529/475086 The English group rules https//t.me/Riocoolapk/96286 ... |
 | 酷安绿色头像交流群 | https://t.me/coolapkchina | 无描述 |
 | LIF's Group - 须知 | https://t.me/MyAndroidTools | 无描述 |
@@ -677,62 +539,60 @@ I am requesting for removal of account limitations.
 | 知日讀者群 | https://t.me/zhijapan | 无描述 |
 | 加密货币与区块链讨论群 | https://t.me/jmhbgroup | 加密货币与区块链频道： https//t.me/biquandaohang |
 | NF讨论群 | https://t.me/netflixchina | 无描述 |
-| Gate.io的小伙伴們 | https://t.me/gate_io | 歡迎！這裡是Gate芝麻開門的華語官方社群。Gate生態相關的一切我們都可以在這裡討論哦！ 新用戶請點擊�... |
+| Gate.io的小伙伴們 | https://t.me/gate_io | 歡迎！這裡是Gate芝麻開門的華語官方社群。Gate生態相關的一切我們都可以在這裡討論哦！ 新用戶請點擊... |
 | Speechlessness | https://t.me/thespeechless | Just sharing beautiful quotes |
 | 内涵段子 | https://t.me/duanzige | 无描述 |
 | 摄影 | https://t.me/cnphotog | 这里是 @Lychee_Li 的摄影群 欢迎对各种摄影作品、技法，题材和器材的讨论！ 本群禁止除群主硬点以外的广... |
 | Koolcenter merlin firmware | https://t.me/xbchat | 华硕、网件路由器 Merlin 第三方固件讨论群 * Merlin for Asus * Merlin for Netgear name-image-generator-taiwindcss.html name-im... |
 | RouterGroup\|软路由\|硬路由\|外贸电视 | https://t.me/ruanlu | 频道：https//t.me/routergroup 置顶：https//t.me/ruanlu/6608 |
 | ss-panel | https://t.me/SSpanel | 无描述 |
-| 阿里云交流群 | https://t.me/Balancer985 | v2ray机场推荐：高墙期间依然坚挺！国外场主搭建的全中转节点 50+节点 全节点解锁 Netflix、HBONOW、Hulu ！✔... |
-| 微软云(Azure)交流群 | https://t.me/Balancer211 | v2ray机场推荐：高墙期间依然坚挺！50+ 全中转节点 全节点解锁 Netflix、HBONOW、Hulu ！✔️20元 一个月 优质�... |
-| 谷歌云(Gcp)交流群 | https://t.me/Balancer166 | v2ray机场推荐：高墙期间依然坚挺！50+节点 全节点解锁 Netflix、HBONOW、Hulu ！✔️20元 一个月，客服全天7*24... |
-| Jailbreak | https://t.me/iOS_Jailbreak | iOS 越狱交流群，也可以约基撩妹！ 但请不要讨论与政治有关话题！ 更严禁打广告和色情内容，一次警告�... |
+| 阿里云交流群 | https://t.me/Balancer985 | v2ray机场推荐：高墙期间依然坚挺！国外场主搭建的全中转节点 50+节点 全节点解锁 Netflix、HBONOW、Hulu ！... |
+| 微软云(Azure)交流群 | https://t.me/Balancer211 | v2ray机场推荐：高墙期间依然坚挺！50+ 全中转节点 全节点解锁 Netflix、HBONOW、Hulu ！20元 一个月 优质... |
+| 谷歌云(Gcp)交流群 | https://t.me/Balancer166 | v2ray机场推荐：高墙期间依然坚挺！50+节点 全节点解锁 Netflix、HBONOW、Hulu ！20元 一个月，客服全天7*24... |
+| Jailbreak | https://t.me/iOS_Jailbreak | iOS 越狱交流群，也可以约基撩妹！ 但请不要讨论与政治有关话题！ 更严禁打广告和色情内容，一次警告... |
 | iOS 越狱 | https://t.me/iOS_jailbreaking | iOS 越狱玩家交流群 |
 | 自由世界之声 | https://t.me/TetgramC | 頻道 https//t.me/hao_tg123 自由世界 https//t.me/Hk_ziyou |
 | wikipedia-zh | https://t.me/wikipedia_zh_n | 本群組為中文維基百科聊天室，主要讨论维基百科站务。 本群另有IRC及discord两群，由转发机器人互联，对... |
-| wikipedia-zh-help | https://t.me/wikipedia_zh_help | 本群为中文维基百科即时求助群，提供编辑、站务及其它维基百科站内相关事务的帮助，請勿在群組裡發�... |
-| wikipedia-zh-game | https://t.me/wikipedia_zh_game | 中文維基遊戲群組。群組規則「請見置頂消息」。已有遊戲：狼人殺、阿瓦隆、Uno、1A2B、偵探任務、屏風�... |
+| wikipedia-zh-help | https://t.me/wikipedia_zh_help | 本群为中文维基百科即时求助群，提供编辑、站务及其它维基百科站内相关事务的帮助，請勿在群組裡發... |
+| wikipedia-zh-game | https://t.me/wikipedia_zh_game | 中文維基遊戲群組。群組規則「請見置頂消息」。已有遊戲：狼人殺、阿瓦隆、Uno、1A2B、偵探任務、屏風... |
 | 臺大維基社 | https://t.me/ntuwpc | 這裡是國立臺灣大學維基研究社Telegram群，與Libera IRC頻道... |
 | Vedio Talk | https://t.me/VedioTalkGroup | 无描述 |
-| 利器 👨🏻‍💻👩‍💻 🧤 | https://t.me/fun_makers | 利器社群在 TG 上的分支。 欢迎分享 iOS / macOS / android / Windows 平台的优秀软件和解决方案。 |
+| 利器   | https://t.me/fun_makers | 利器社群在 TG 上的分支。 欢迎分享 iOS / macOS / android / Windows 平台的优秀软件和解决方案。 |
 | Coolapk Chat Group | https://t.me/coolapkxianliao | 欢迎新人哦(๑•̀ㅂ•́)و✧ 本群非酷安官方群哦 有事私聊或艾特 @Hakurei_Reimu233 |
 | 酷安 | https://t.me/cool_apk | 禁止人身攻击 |
 | Digital Immigrants丨Want Want Lobby | https://t.me/Licensess | 迎宾处 |
-| 合租社群-Netflix\|YouTube\|Spotify \|office365\|Hbo\|Surge\|美剧\|等音乐影视聊天机场电影盒子软路由 | https://t.me/hezu1 | 合租指南 https//hezu.wiki 敬请关注通知频道 @hezu2 📣聊天群规如下： 1️⃣本群属于合租交流群，禁止讨论政... |
+| 合租社群-Netflix\|YouTube\|Spotify \|office365\|Hbo\|Surge\|美剧\|等音乐影视聊天机场电影盒子软路由 | https://t.me/hezu1 | 合租指南 https//hezu.wiki 敬请关注通知频道 @hezu2 聊天群规如下： 本群属于合租交流群，禁止讨论政... |
 | 品云合租 | https://t.me/PinYunHeZu | 品云合租群 审核Bot @PinYunHZ_bot |
-| 合租小车🚗 | https://t.me/TogetherHub | 无描述 |
+| 合租小车 | https://t.me/TogetherHub | 无描述 |
 | 流媒体交流 | https://t.me/zxc1017yyfx | Gv Gmail 美区礼品卡 https//taohao.me @googlevoicebao |
 | Freetrial.store | https://t.me/FreetrialStore | 售前售后请私聊 @Freetrialstore_bot 本群通知频道 @freetrialsell 自助购买链接：https//freetrial.store |
-| EhViewer [DEPRECATED] | https://t.me/ehviewer | EhViewer・DEPRECATED・交流群 不信谣，不传谣； 莫发广告，拒绝黄图； 文明用语，不准打架； 同则相亲，异�... |
-| 谷歌、微软云盘讨论群 | https://t.me/google_win | 自助购物 https//888f.store 前缀修改 @pjassistantbot ★本群 🈲黄 🈲暴 🈲广告 🈲涉及政治话题 https//t.me/Remux_21... |
-| Via Official Group | https://t.me/viatg | ⚠️This group is deprecated, please join the new group https//t.me/+LIsVxUtr3wxiMmI1 ⚠️该群组已废弃，请加入新群组： htt... |
+| 谷歌、微软云盘讨论群 | https://t.me/google_win | 自助购物 https//888f.store 前缀修改 @pjassistantbot ★本群 黄 暴 广告 涉及政治话题 https//t.me/Remux_21... |
+| Via Official Group | https://t.me/viatg | This group is deprecated, please join the new group https//t.me/+LIsVxUtr3wxiMmI1 该群组已废弃，请加入新群组： htt... |
 | Magisk 吹水 (unofficial) | https://t.me/magiskCNshare | 老鸽频道： @XposedCN @magiskCN 大咕群组： @xposedCNshare 请不要在本群内发起与Magisk毫无关系的话题～ |
 | Spotify Addict Group | https://t.me/spotifyaddict | Spotify Addict Group 本群邀请链接 https//t.me/spotifyaddict Spotify 资讯频道： https//t.me/spotifynews S.A.G 公共歌单： http... |
 | 峰哥分享引导频道 | https://t.me/fengsharegroup | 本频道只是个指引频道, 加群请点以下链接! https//t.me/joinchat/ICF7eki3974uTl6GL8hJzg |
-| TG技术党 | https://t.me/MRHXPJ | 🏳️‍🌈本群主题：包括但不限于关于美区APP代购、TIKTOK、机场、吹水、不露点NSFW等…同时讨论任何有�... |
+| TG技术党 | https://t.me/MRHXPJ | 本群主题：包括但不限于关于美区APP代购、TIKTOK、机场、吹水、不露点NSFW等…同时讨论任何有... |
 | ARM&X86&VPS&聊车玩家交流群，专业！ | https://t.me/PIN1Group | 无描述 |
-| 小声读书 ☘ | https://t.me/what_youread | 小声读书是一个探索数字阅读可能性和未来的开放项目，致力于打破信息茧房，挖掘价值信息。亦是一份�... |
-| 全能搜索专属中文无码 电子书 频道 群组 | https://t.me/ziyuanfengxiang59 | 已经开起自动删除模式 更加隐私的搜索 合作 解封 找 书 @Qeqe_bot |
-| 好读-ReadFine交流总群 | https://t.me/ReadfineChat | 频 道 @Readfine 交流群 @ReadfineChat 好读提供电子书一站式阅读体验，一键下载，享受读趣。在这里因为有您�... |
-| 读书分享 | https://t.me/dushufenxiang_chat | 群规： 1. 请友好交流，讨论请尽量点出重点，想好再说。无论是读书分享，影视音乐，科学自然，旅游轶�... |
-| zread 读书会 📚 | https://t.me/zread | ❤️ 欢迎书友们 或许你正在寻觅， 那一隅祥和。 或许你正在等待， 那心之静谧。 畅游书海，以书会友�... |
+| 小声读书  | https://t.me/what_youread | 小声读书是一个探索数字阅读可能性和未来的开放项目，致力于打破信息茧房，挖掘价值信息。亦是一份... |
+| 好读-ReadFine交流总群 | https://t.me/ReadfineChat | 频 道 @Readfine 交流群 @ReadfineChat 好读提供电子书一站式阅读体验，一键下载，享受读趣。在这里因为有您... |
+| 读书分享 | https://t.me/dushufenxiang_chat | 群规： 1. 请友好交流，讨论请尽量点出重点，想好再说。无论是读书分享，影视音乐，科学自然，旅游轶... |
+| zread 读书会  | https://t.me/zread |  欢迎书友们 或许你正在寻觅， 那一隅祥和。 或许你正在等待， 那心之静谧。 畅游书海，以书会友... |
 | Chinese Developers | https://t.me/ChineseDevelopers | 中国开发者交流群 |
 | BAT 大家庭 | https://t.me/china_net_group | 无描述 |
-| 韭菜防区 Ashare_irl | https://t.me/China_irl | 流浪防区 China_irl 官方群，已与r/china_irl太监区割席。已割席！*太监和浪友别来错地方* 1. 不要人身攻击、�... |
+| 韭菜防区 Ashare_irl | https://t.me/China_irl | 流浪防区 China_irl 官方群，已与r/china_irl太监区割席。已割席！*太监和浪友别来错地方* 1. 不要人身攻击、... |
 | 主机贴士(zhujitips.com) | https://t.me/BWH1NET | 主机贴士引导频道 |
 | vKvHxAkW | https://t.me/huochesiji | 无描述 |
-| Google Voice讨论组 | https://t.me/swatpc1 | 本讨论组旨在为指引新人了解 北美电话卡、Google Voice的入门，探讨使用中遇到的一般问题和其他需注意的�... |
+| Google Voice讨论组 | https://t.me/swatpc1 | 本讨论组旨在为指引新人了解 北美电话卡、Google Voice的入门，探讨使用中遇到的一般问题和其他需注意的... |
 | 专业Linux | https://t.me/professionallinux | 无描述 |
-| 酸奶机场VPN-SSR2.0✈️NSFW🔞 | https://t.me/ssruSSR | 无描述 |
+| 酸奶机场VPN-SSR2.0NSFW | https://t.me/ssruSSR | 无描述 |
 | 拾趣 | https://t.me/peekfun | 分享一点有趣的事情、有用的东西 |
 | 苹果旧版交流 | https://t.me/xinapp | 无描述 |
 | Amazon 海淘购物交流群 | https://t.me/firstAmazon | 美亚(美国亚马逊)代购、拼单、转运、优惠劵、Fire TV Stick 团购、海淘交流。 |
 | Cloudflare 在中国 | https://t.me/CN_Cloudflare | Cloudflare在中国的用户（站长）交流群 我们聊：关于站长周边/开发者资源（工具、脚本、源码）、VPS/WAF/CDN... |
-| 左罗·TG·交流 | https://t.me/zuoluotv | ZUOLUOTV 专属交流群 ✅ 避免广告骚扰，请联系群主@luolei 说明来意，验证通过方可入群 TECH / TRAVEL / LIFESTYLE Y... |
+| 左罗·TG·交流 | https://t.me/zuoluotv | ZUOLUOTV 专属交流群  避免广告骚扰，请联系群主@luolei 说明来意，验证通过方可入群 TECH / TRAVEL / LIFESTYLE Y... |
 | 91yun.co 大海航行靠舵手 | https://t.me/im91yun | 询问Google能解决的问题、自己动手能操作试一试解决的问题一律飞机票，去bbs问问题无限制。 主站 https//ww... |
-| 正规群 _(:3 」∠)_ | https://t.me/zhenggui | 主机群（VPS、独立服务器、虚拟主机、域名等） 本群为新手向，但是提问前仍请做一些功课。 网站：https/... |
-| 🤣古博 - 靠谱VPS交流群（禁止名字打广告） | https://t.me/guboorg | VPS测速，评测，推荐 VPS补货推荐通知 https//t.me/vpscang www.gubo.org www.vpscang.com 友情推荐 @liyuans |
+| 正规群| https://t.me/zhenggui | 主机群（VPS、独立服务器、虚拟主机、域名等） 本群为新手向，但是提问前仍请做一些功课。 网站：https/... |
+| 古博 - 靠谱VPS交流群（禁止名字打广告） | https://t.me/guboorg | VPS测速，评测，推荐 VPS补货推荐通知 https//t.me/vpscang www.gubo.org www.vpscang.com 友情推荐 @liyuans |
 | Technical Blog \| 技術博客 | https://t.me/Technical_Blog | 无描述 |
 | 微基主机讨论组 - 原50KVM/50VZ | https://t.me/network50_chat | 无描述 |
 | Nathosts主机交流群 | https://t.me/nathosts | Nathosts官方讨论群 官网www.nathosts.com |
@@ -740,23 +600,21 @@ I am requesting for removal of account limitations.
 | 中文独立博客 | https://t.me/indieBlogs | Chinese independent blogs |
 | 黑苹果osx86项目中文讨论/Hackintosh CHN Discussion | https://t.me/osx86zh | PC安装macOS的各种相关问题讨论群 本群直接ban伸手党 提问之前请确认你已在 Google 上搜索过并已阅读置顶信... |
 | Chromebook CN | https://t.me/chromebook_cn | Chromebook 中文讨论组 (Chinese Group) Spam账号较多，本群已开启人工验证，如需进群可以私管理 @twiceyuan |
-| C 语言中文交流 | https://t.me/Clanguagezh | C 是一种通用的程式語言，广泛用于系统软件与应用软件的开发。 禁止广告、招聘、引战、开车、拼车、�... |
 | C++ 中文交流 | https://t.me/cpluspluszh | 欢迎你来这里交流编程经验！ Code with love 加入即视为您遵守以下规则 禁止广告、招聘、引战、开车、拼车... |
 | CSS 討論區 | https://t.me/csstw | HTML和CSS的討論區 友情联盟： @coderzh 台灣區塊鏈遊戲社群 https//t.me/GBGATW |
 | Haskell 中文交流 | https://t.me/haskellzh | Haskell 是一种标准化的，通用的纯函数程序语言，有非限定性语义和强静态类型 误封申诉： @SCP_079_TICKET_BOT... |
 | JavaScript 中文交流 | https://t.me/javascriptzh | JavaScript，通常缩写为 JS，是一种高级的，解释执行的编程语言 请勿广告、推广、开车 误封申诉： @SCP_079_T... |
-| Julia 编程语言交流 | https://t.me/julialangzh | Julia 是一个面向科学计算的高性能动态高级程序设计语言。在许多情况下拥有能与静态编译语言相媲美的�... |
+| Julia 编程语言交流 | https://t.me/julialangzh | Julia 是一个面向科学计算的高性能动态高级程序设计语言。在许多情况下拥有能与静态编译语言相媲美的... |
 | 小众 App 交流群 | https://t.me/appfoundgroup | 无描述 |
-| 版本控 | https://t.me/nextnb | 软件、硬件、经验等各种能让自己和�... |
+| 版本控 | https://t.me/nextnb | 软件、硬件、经验等各种能让自己和... |
 | MWeb 及相关讨论 | https://t.me/mwebapp | 无描述 |
-| MOZE | https://t.me/mozeapp | 這裏是最美記帳應用 MOZE 官方 Telegram �... |
-| 岁寒输入法交流群 | https://t.me/SuiHanIME | 欢迎岁寒输入法的初学者和爱好者到�... |
+| MOZE | https://t.me/mozeapp | 這裏是最美記帳應用 MOZE 官方 Telegram ... |
+| 岁寒输入法交流群 | https://t.me/SuiHanIME | 欢迎岁寒输入法的初学者和爱好者到... |
 | hyperapp | https://t.me/hyperapp | 无描述 |
 | Docker | https://t.me/dockertutorial | Docker 学习\|交流\|分享 Docker \| Moby \| Docker... |
-| Pin apps | https://t.me/PinTG | 在这里讨论 Pin 和 JSBox 等应用 📌提问... |
-| 奇点 | https://t.me/jidian | 欢迎来到奇点用户群！ 这是一个面向�... |
+| Pin apps | https://t.me/PinTG | 在这里讨论 Pin 和 JSBox 等应用 提问... |
+| 奇点 | https://t.me/jidian | 欢迎来到奇点用户群！ 这是一个面向... |
 | 雷神之锤 | https://t.me/thorshu | Thor 官方群已转为私群，本群仅仅是为... |
-| KidO | https://t.me/Pythonista3jiaoliuqun | itsfeobot ! |
 | iTools | https://t.me/toolinbox | macOS 工具箱：https://toolinbox.net |
 | Aria2 中文交流群 | https://t.me/Aria2_CN | 无描述 |
 | Pure Writer Releases | https://t.me/purewriter | Changelogs in this channel are usually written in ... |
@@ -765,23 +623,23 @@ I am requesting for removal of account limitations.
 | IINA | https://t.me/IINAUsers | The official discussion group for IINA. |
 | RSSHub - Everything is RSSible | https://t.me/rsshub | Channel @awesomeRSSHub Repo https://github.com/D... |
 | Mac玩儿法茶馆 | https://t.me/waerfa | 无描述 |
-| APP喵-阿喵软件资源共享 | https://t.me/appmew | 发现分享好用软件，优质资源，网站�... |
-| LIHAI 分享 | https://t.me/lihaiba | 一个分享频道，进频道先看置顶，不�... |
+| APP喵-阿喵软件资源共享 | https://t.me/appmew | 发现分享好用软件，优质资源，网站... |
+| LIHAI 分享 | https://t.me/lihaiba | 一个分享频道，进频道先看置顶，不... |
 | TelePlus \| TelePro | https://t.me/TelePlus_Group | 无描述 |
-| MK播放器 for M3U8 | https://t.me/MKPlayerApp | 这里是 MK播放器 for M3U8 交流群，欢迎�... |
+| MK播放器 for M3U8 | https://t.me/MKPlayerApp | 这里是 MK播放器 for M3U8 交流群，欢迎... |
 | 畅邮（Cymail） | https://t.me/cyemail | 无描述 |
 | Mixin Network (XIN) | https://t.me/MixinCommunity | Mixin Network solves the problems of slow transact... |
 | 52破解信息 | https://t.me/wuaipojie | 无描述 |
-| Launch Center Pro 交流分享 | https://t.me/lcpapp | Launch Center Pro 交流分享群，欢迎大家�... |
-| Reddigram | https://t.me/reddigram | ❌NO SPAM ❌NO NSFW ❌NO EMOJI ❌NO SELFIES �... |
-| 🇬🇧 Nicegram Chat | https://t.me/nicegramchat | Official Nicegram chat! Channel @nicegramapp Navi... |
-| AdGuard | https://t.me/AdGuard_chinese | adguard.com 官方网站链接。AdGuard信息反�... |
+| Launch Center Pro 交流分享 | https://t.me/lcpapp | Launch Center Pro 交流分享群，欢迎大家... |
+| Reddigram | https://t.me/reddigram | NO SPAM NO NSFW NO EMOJI NO SELFIES ... |
+|  Nicegram Chat | https://t.me/nicegramchat | Official Nicegram chat! Channel @nicegramapp Navi... |
+| AdGuard | https://t.me/AdGuard_chinese | adguard.com 官方网站链接。AdGuard信息反... |
 | VShareCloud | https://t.me/VShareCloud | 无描述 |
 | Telegreat Desktop 中文討論區 (Mandarin Chat) | https://t.me/TelegreatX | 已停止開發，請改用 @tg_x64 |
-| 小点播放器[请自签iplayr使用] | https://t.me/dotplayer | 开发者账号被封，一年后再和苹果沟�... |
+| 小点播放器[请自签iplayr使用] | https://t.me/dotplayer | 开发者账号被封，一年后再和苹果沟... |
 | Here内测群 | https://t.me/HereApp | Get invite code @Here02 - Channel @HereChannel ... |
 | VNoteX | https://t.me/vnotex | VNote Official Group A pleasant note-taking platfo... |
-| GBox官方交流群 | https://t.me/GBoxTG | GBox是一款免越狱可给ipa签名的工具，�... |
+| GBox官方交流群 | https://t.me/GBoxTG | GBox是一款免越狱可给ipa签名的工具，... |
 | GBox Official | https://t.me/GBoxOfficial | GBox is a no jailbreak required re-sign tool for i... |
 | Transno | https://t.me/transnousergroup | Transno - Outlines, Notes, Mind Maps |
 | FastClip \| Stay Sponsors | https://t.me/fastclipchat | https://fastclip.app |
@@ -790,10 +648,10 @@ I am requesting for removal of account limitations.
 | 时光 | https://t.me/sgxxqg | 无描述 |
 | Hamibot | https://t.me/HamibotChat | 网站首页：https://hamibot.com 国内站点：... |
 | Anti Revoke Chat | https://t.me/AntiRevokeChat | 无描述 |
-| 简悦 - SimpRead | https://t.me/simpreadgroup | 嗨，谢谢使用简悦，欢迎加入简悦「�... |
+| 简悦 - SimpRead | https://t.me/simpreadgroup | 嗨，谢谢使用简悦，欢迎加入简悦「... |
 | flomo浮墨卡片笔记 | https://t.me/flomoapp | flomoapp.com 官方群 |
 | ZOE Group | https://t.me/ZOEAPP | 无描述 |
-| DEVONthink Chinese | https://t.me/DEVONthink | DEVONthink用户交流，兼DT2简体中文语言�... |
+| DEVONthink Chinese | https://t.me/DEVONthink | DEVONthink用户交流，兼DT2简体中文语言... |
 | Oh my tickets! | https://t.me/Oh_my_tickets | Oh why my tickets listed he... |
 | mjj18 | https://t.me/mjj18 | 带镜像地址的 Hostloc 推送频道 |
 | 西柚论坛新帖推送频道 | https://t.me/xiu_news | 欢迎大家加入西柚论坛新帖推... |
@@ -812,20 +670,19 @@ I am requesting for removal of account limitations.
 | VPS简测 | https://t.me/vps_test | 各类VPS |
 | VPS.Dance VPS+IPLC | https://t.me/vpsdance | https://vps.dance - vps测评... |
 | 主机情报 \| 优惠 \| 补货 \| 测评 | https://t.me/hostcab | 推送主机/服务器优惠、测评和... |
-| VPS Sale/Restock Alerts | https://t.me/vps_alerts | The latest special offers f... |
 | Monitor Captain | https://t.me/monitor_captain | Monitor for Sales of Sparta... |
 | HostMonit-全球主机补货通知 | https://t.me/hostmonit | HostLoc新贴推送、补货通知群... |
 | BuyVM补货通知（非官方） | https://t.me/buyvmchannel | Looking Glass： 拉斯维加斯... |
 | 搬瓦工补货推送 | https://t.me/BandwagonHostNews | 搬瓦工（BandwagonHost）补货... |
-| ⏰ 闪购提醒 | https://t.me/virmach_sale | VirMach 闪购监控+估价+语音... |
+|  闪购提醒 | https://t.me/virmach_sale | VirMach 闪购监控+估价+语音... |
 | RackNerd – 官方促销信息 | https://t.me/racknerd_promo | 定期推送RackNerd官方最新的V... |
 | VPS商家评论频道 | https://t.me/vps_reviews | 一家之言，兼听则明，自己判... |
 | 全球VPS余量监控 | https://t.me/VPS_spiders | 各网站各渠道监控爬虫合集，... |
 | Leonn的博客 | https://t.me/liyuans | 主要内容为低价主机资源，会... |
 | 特价VPS 机场分享 | https://t.me/Tjjcfx | 不定时分享，转载特价的VPS和... |
-| 🥳只推VPS 不推币(默认带aff) – VPS仓/古博 | https://t.me/vpscang | VPS推荐, VPS仓补货等信息. ... |
+| 只推VPS 不推币(默认带aff) – VPS仓/古博 | https://t.me/vpscang | VPS推荐, VPS仓补货等信息. ... |
 | Linux软件收录 | https://t.me/linuxsoft_zh_CN | Linux 日常软件收录 日常应用... |
-| Linuxgram 🐧 | https://t.me/linuxgram | News and info from the Linu... |
+| Linuxgram  | https://t.me/linuxgram | News and info from the Linu... |
 | Phoronix News | https://t.me/Phoronix | Phoronix News |
 | GNU/Linux | https://t.me/linux_group | News, discussions and help ... |
 | Linux For Everyone Community | https://t.me/linux4everyone | Welcome to the Linux For Ev... |
@@ -834,9 +691,9 @@ I am requesting for removal of account limitations.
 | Arch Linux Updates | https://t.me/archlinuxcn_updates | Arch Linux 官方和中文社区仓... |
 | Python 中文交流 | https://t.me/pythonzh | 分享心得，共同进步 进群请... |
 | Python Courses | https://t.me/Python53 | A channel for educational P... |
-| Learn Python | https://t.me/LearnPython3 | ⭐️ Download and watch the b... |
+| Learn Python | https://t.me/LearnPython3 |  Download and watch the b... |
 | python 自学交流 | https://t.me/P_Y_T_H_O_N | 学习、分享、成长 |
-| 📚Python Books | https://t.me/pythonlbooks | 📚Python библиотека admin -... |
+| Python Books | https://t.me/pythonlbooks | Python библиотека admin -... |
 | Python Resources | https://t.me/pythonres | Python programming language... |
 | PythonHub | https://t.me/PythonHub | News &amp; links about Pyth... |
 | Python etc | https://t.me/pythonetc | Regular tips about Python a... |
@@ -845,19 +702,19 @@ I am requesting for removal of account limitations.
 | Python | https://t.me/Python | You will be muted until you... |
 | The Devs Network | https://thedevs.network/ | Developers Community on Telegram |
 | Android Development Ebooks | https://t.me/devchampions | Loads of IT PDF books |
-| 🤖 Coding News ⚡️ | https://t.me/CodingNews | High quality articles, vide... |
+|  Coding News  | https://t.me/CodingNews | High quality articles, vide... |
 | Devs Share | https://t.me/thedevs_share | Part of @thedevs Rules - G... |
 | The Devs | https://t.me/thedevs | Developers community on Tel... |
 | JSWorld | https://t.me/java_script_world | JavaScript, HTML, CSS, Node... |
 | Web Dev | https://t.me/webdel | Web Development news feed. ... |
 | Front End World | https://t.me/front_end_first | New articles about Front En... |
-| TheFrontEnd🔥 | https://t.me/thefrontend | 📝 Articles 🗞 News 👓 Tutoria... |
+| TheFrontEnd | https://t.me/thefrontend |  Articles  News  Tutoria... |
 | FrontEnd Development | https://t.me/fedevelopment | Полезные ссылки иHTML, CSS,... |
 | Data Stitches | https://t.me/datastitches | 分享数据可视化，交互叙事项... |
 | Data Science Archive | https://t.me/DataScienceArchive | 小熊猫的个人工具收纳箱，还... |
 | Data Scientology | https://t.me/datascientology | Hot data science related po... |
 | 'Karim Iskakov – канал (ex: Loss Function Porn)' | https://t.me/karim_iskakov | 'TODO: channel description E...' |
-| Data Science by ODS.ai 🦜 | https://t.me/opendatascience | First Telegram Data Science... |
+| Data Science by ODS.ai  | https://t.me/opendatascience | First Telegram Data Science... |
 | Data Science | https://t.me/datascienceiot | Data Science. По всем вопро... |
 | DataFlair | https://t.me/dataflair | This channel is meant to pr... |
 | Data Science,ML & AI Nugget Chats | https://t.me/DatascienceChats | Discussion community for DS... |
@@ -885,19 +742,15 @@ I am requesting for removal of account limitations.
 *   iTunes Gift Card:[http://t.me/iTunesGift](http://t.me/iTunesGift)
 *   Java Programming Chat:[http://t.me/javaprogrammingchat](http://t.me/javaprogrammingchat)
 *   ZeroNet[zh]:[https://t.me/joinchat/AAAAAAtSeltSs7ffxR0wzw](https://t.me/joinchat/AAAAAAtSeltSs7ffxR0wzw)
-*   Beijing GNU/Linux User Group:[https://t.me/beijinglug](https://t.me/beijinglug)
-*   美剧交流群:[https://t.me/SSKMJBTS](https://t.me/SSKMJBTS)
 *   Netflix 讨论:[https://t.me/joinchat/C94vkUP2WbygEhA59U4mZA](https://t.me/joinchat/C94vkUP2WbygEhA59U4mZA)
 *   eSir PlayGround:[https://t.me/joinchat/JjxmyRZZXJWb74I-sCrryA](https://t.me/joinchat/JjxmyRZZXJWb74I-sCrryA)
 *   机场联萌 - Linux&vps@SSpanel:[http://t.me/supermarket666](http://t.me/supermarket666)
 *   Vim 用户交流群:[http://t.me/vimhub](http://t.me/vimhub)
 *   奈飞小铺:[https://t.me/joinchat/V2Qxg-u4XncM3F9m](https://t.me/joinchat/V2Qxg-u4XncM3F9m)
-*   拼车小组:[https://t.me/PinCheGroup](https://t.me/PinCheGroup)
 *   Ben 先生的杂货铺:[https://t.me/joinchat/K1vTsBMebnPn7mLwR6KGmA](https://t.me/joinchat/K1vTsBMebnPn7mLwR6KGmA)
 *   Spotify 使用者:[https://t.me/joinchat/DlW6BkAiT7ReIIADtANzYw](https://t.me/joinchat/DlW6BkAiT7ReIIADtANzYw)
 *   奈菲影视 官方交流群:[https://t.me/joinchat/KmUaGRMWdO29JVd3wcCHCg](https://t.me/joinchat/KmUaGRMWdO29JVd3wcCHCg)
 *   日本語学習 Japanese Study:[https://t.me/joinchat/BGDV_Qcq7MTcpiFkB2n7Fw](https://t.me/joinchat/BGDV_Qcq7MTcpiFkB2n7Fw)
-*   Affyun.com:[https://t.me/pingcat](https://t.me/pingcat)
 *   GigsGigsCloud.com 意见交流:[http://t.me/gigsgigscloudgroup](http://t.me/gigsgigscloudgroup)
 *   人人影视字幕文件:[http://t.me/yyets_subtitles](http://t.me/yyets_subtitles)
 *   Perl 中文交流:[https://t.me/perlzh](https://t.me/perlzh)
@@ -908,11 +761,9 @@ I am requesting for removal of account limitations.
 *   Kali / BlackArch Linux 中文交流:[https://t.me/hackerzh](https://t.me/hackerzh)
 *   CentOS 中文:[https://t.me/centoszh](https://t.me/centoszh)
 *   Ubuntu 中文:[https://t.me/ubuntuzh](https://t.me/ubuntuzh)
-*   Java/Android 开发交流:[https://t.me/java_android_dev](https://t.me/java_android_dev)
 *   大数据杂谈:[https://t.me/bigdatazh](https://t.me/bigdatazh)
 *   Frontend 前端中文技术交流:[https://t.me/frontend_talk](https://t.me/frontend_talk)
 *   Hexo 博客交流:[https://t.me/hexozh](https://t.me/hexozh)
-*   Hugo 博客交流:[https://t.me/hugoblog](https://t.me/hugoblog)
 *   ZeroNet 中文交流:[https://t.me/zeronetzh](https://t.me/zeronetzh)
 *   体育爱好者 / 足球 / 篮球 / NBA/CBA 交流:[https://t.me/tiyu365](https://t.me/tiyu365)
 *   Wallpapers 壁纸:[https://t.me/G_Wallpapers](https://t.me/G_Wallpapers)
@@ -922,7 +773,7 @@ I am requesting for removal of account limitations.
 *   树莓派:[https://t.me/shumeipai](https://t.me/shumeipai)
 *   中英語言学习:[https://t.me/LinguisticAcademy](https://t.me/LinguisticAcademy)
 *   TechCrunch 中文讨论组:[https://t.me/tcchinese](https://t.me/tcchinese)
-*   🀄️ Fedora 中文用户组:[https://t.me/fedorazh](https://t.me/fedorazh)
+*    Fedora 中文用户组:[https://t.me/fedorazh](https://t.me/fedorazh)
 *   Tg 云音乐:[https://t.me/Tgsongs](https://t.me/Tgsongs)
 *   Handshake 中文社区:[https://t.me/handshake_cn](https://t.me/handshake_cn)
 *   第二现场:[https://t.me/dearlive](https://t.me/dearlive)
@@ -945,9 +796,8 @@ I am requesting for removal of account limitations.
 *   中文翻译机器人反馈群:[https://t.me/fanyi_group](https://t.me/fanyi_group)
 *   SaltyLeo 的博客讨论组:[https://t.me/SaltyLeo_blog](https://t.me/SaltyLeo_blog)
 *   OpenWrt Discuss CTCGFW’s Group:[https://t.me/ctcgfw_openwrt_discuss](https://t.me/ctcgfw_openwrt_discuss)
-*   anki 交流群:[https://t.me/anki_app](https://t.me/anki_app)
 *   大佬装逼群:[https://t.me/xddos11](https://t.me/xddos11)
-*   腾讯云☆阿里云🅥:[https://t.me/TencentAliyun](https://t.me/TencentAliyun)
+* 腾讯云☆阿里云:[https://t.me/TencentAliyun](https://t.me/TencentAliyun)
 *   MugglePay 麻瓜宝用户群:[https://t.me/mugglepay](https://t.me/mugglepay)
 *   Linmi 简日志:[https://t.me/cmemo](https://t.me/cmemo)
 *   硬核英语 / Hardcore English:[https://t.me/hardcoreng](https://t.me/hardcoreng)
@@ -957,7 +807,7 @@ I am requesting for removal of account limitations.
 *   叶清风的小店的讨论组:[https://t.me/OwO_G](https://t.me/OwO_G)
 *   期货与期权 Derivatives:[https://t.me/CNderivatives](https://t.me/CNderivatives)
 *   键盘交流群:[https://t.me/keyboard_cn](https://t.me/keyboard_cn)
-*   闲蛋面板🥚交流群:[https://t.me/xdzzmb](https://t.me/xdzzmb)
+*   闲蛋面板交流群:[https://t.me/xdzzmb](https://t.me/xdzzmb)
 
 <a id="京豆"></a>
 ### 京豆
@@ -971,7 +821,6 @@ I am requesting for removal of account limitations.
 ### 翻墙
 
 *   机场VPN导航站:[https://vpnnav.github.io/](https://vpnnav.github.io/)
-*   Shadowsocks&Clash:[https://t.me/shadowsocks_clash](https://t.me/shadowsocks_clash)
 *   不良林:[https://t.me/buliang00](https://t.me/buliang00)
 *   搬瓦工 (BandwagonHost):[https://t.me/BandwagonHostUsers](https://t.me/BandwagonHostUsers)
 *   Surge 交流:[https://t.me/loveapps](https://t.me/loveapps)
@@ -1021,14 +870,12 @@ I am requesting for removal of account limitations.
 *   MunClolud:[https://t.me/joinchat/E5UhwEOdb4UtA_VbonoxDw](https://t.me/joinchat/E5UhwEOdb4UtA_VbonoxDw)
 *   Flysocks-Server:[https://t.me/flysocks](https://t.me/flysocks)
 *   loriCloud:[https://t.me/loricloud](https://t.me/loricloud)
-*   盈科數碼動力 Pacific Century CyberWorks Limited:[https://t.me/ssrcloud](https://t.me/ssrcloud)
 *   THE.SSR 官方售后群 (BLINKLOAD):[https://t.me/thessrgroup](https://t.me/thessrgroup)
 *   永久公益机场:[https://t.me/AC_FFree](https://t.me/AC_FFree)
 *   大佬吹牛群:[https://t.me/xddos0](https://t.me/xddos0)
 *   少数人 TG 交流群:[https://t.me/shaoshurenx](https://t.me/shaoshurenx)
 *   DLK 的奔放交流时间:[https://t.me/dlkvpn](https://t.me/dlkvpn)
 *   泡泡云:[https://t.me/popocloud](https://t.me/popocloud)
-*   Mac 翻墙・SpechtLite 交流群:[https://t.me/SpechtLite](https://t.me/SpechtLite)
 *   GFW 吐槽 && 翻墙方法讨论:[https://t.me/DiscussCrossGFW](https://t.me/DiscussCrossGFW)
 *   VPS 全球主機交流:[https://t.me/VPSchat](https://t.me/VPSchat)
 *   BIS 科学上网:[https://t.me/BISproject](https://t.me/BISproject)
@@ -1045,7 +892,6 @@ I am requesting for removal of account limitations.
 *   章鱼哥的 SSPanel 之家:[https://t.me/woaizyg](https://t.me/woaizyg)
 *   枫之谷加速:[https://t.me/fzgjs](https://t.me/fzgjs)
 *   VPS 信号旗情报本部:[https://t.me/vps_xinhaoqi](https://t.me/vps_xinhaoqi)
-*   小火箭 / 圈叉非官方群，Shadowrocke/QX:[https://t.me/shadowrocket_unofficial](https://t.me/shadowrocket_unofficial)
 *   中信加速器 VPN 官方群:[https://t.me/zxfast](https://t.me/zxfast)
 *   火箭写书:[https://t.me/woicesu](https://t.me/woicesu)
 *   SSRSpeed N 使用交流:[https://t.me/SSRSpeedN](https://t.me/SSRSpeedN)
@@ -1054,26 +900,14 @@ I am requesting for removal of account limitations.
 <a id="软件"></a>
 ### 软件
 
-*   Microsoft users:[https://t.me/Microsofthelp](https://t.me/Microsofthelp)
 *   捷径 Shortcuts:[https://t.me/SiriShortcuts](https://t.me/SiriShortcuts)
 *   捷径社区:[https://t.me/shortcuts_cn](https://t.me/shortcuts_cn)
 *   Snipaste:[https://t.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ](https://t.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ)
 *   Snipaste Discuss:[https://t.me/joinchat/BGyWwEDqrqiwizDA6gt16g](https://t.me/joinchat/BGyWwEDqrqiwizDA6gt16g)
 *   Price Tag:[https://t.me/pricetagapp](https://t.me/pricetagapp)
-*   Chrome:[https://t.me/ChromeCN](https://t.me/ChromeCN)
-*   Thor HTTP Sniffer:[https://t.me/thoranubis](https://t.me/thoranubis)
-*   Thor/HTTP/JSBox/ 捷径 / Cydia 交流群:[https://t.me/yqc_666](https://t.me/yqc_666)
-*   X.cat:[https://t.me/PcatApp](https://t.me/PcatApp)
-*   Drafts:[https://t.me/drafts4](https://t.me/drafts4)
-*   Lucis（优雅的第三方 Tumblr 客户端）:[https://t.me/LucisApp](https://t.me/LucisApp)
 *   LyricsX:[https://t.me/LyricsXTestFlight](https://t.me/LyricsXTestFlight)
-*   码农群英会:[https://t.me/devmanman](https://t.me/devmanman)
-*   Sifter:[https://t.me/sifterapp](https://t.me/sifterapp)
 *   PPHub 官方群:[https://t.me/joinchat/Jn89QxI2MWt9hgTLQQW2Gg](https://t.me/joinchat/Jn89QxI2MWt9hgTLQQW2Gg)
 *   Cuto 壁纸:[https://t.me/joinchat/BC6PtD89sEGgHKR28OtQVA](https://t.me/joinchat/BC6PtD89sEGgHKR28OtQVA)
-*   UpperSoft - 讨论组:[https://t.me/UpperSoftDiscuss](https://t.me/UpperSoftDiscuss)
-*   软件技术资源共享:[https://t.me/SharedResourcesplus](https://t.me/SharedResourcesplus)
-*   记账应用讨论:[https://t.me/accountingapps](https://t.me/accountingapps)
 *   AdGuard Chat [EN]:[https://t.me/adguard_en](https://t.me/adguard_en)
 *   Adguard [CN]:[https://t.me/adguard_cn](https://t.me/adguard_cn)
 *   Gridea 群组:[https://t.me/joinchat/IDY0ahRqb8NPodv95BNpBg](https://t.me/joinchat/IDY0ahRqb8NPodv95BNpBg)
@@ -1084,17 +918,9 @@ I am requesting for removal of account limitations.
 *   PanDownload 交流群:[https://t.me/joinchat/Lz9fSlOgUUyinc5N7Gv6tg](https://t.me/joinchat/Lz9fSlOgUUyinc5N7Gv6tg)
 *   APKs, ROMs & Tools:[https://t.me/r3l3as3s](https://t.me/r3l3as3s)
 *   期待 APP:[https://t.me/angeliachat](https://t.me/angeliachat)
-*   Elpass:[https://t.me/ElpassApp](https://t.me/ElpassApp)
 *   uTools:[https://t.me/u_tools](https://t.me/u_tools)
-*   ttte for Twitter:[https://t.me/ttteapp](https://t.me/ttteapp)
-*   Pigeon Insiders:[https://t.me/pigeon_app](https://t.me/pigeon_app)
-*   VVebo 官方群:[https://t.me/vvebogroup](https://t.me/vvebogroup)
-*   VVeboX 非官方群:[https://t.me/VVeboX_unofficial](https://t.me/VVeboX_unofficial)
 *   pyTelegramBotAPI:[https://t.me/joinchat/Bn4ixj84FIZVkwhk2jag6A](https://t.me/joinchat/Bn4ixj84FIZVkwhk2jag6A)
-*   Subs - subscriptions tracker:[https://t.me/app_subs](https://t.me/app_subs)
-*   Scriptable 交流群:[https://t.me/Scriptable_JS](https://t.me/Scriptable_JS)
 *   QPomelo Apps:[https://t.me/qpomelo_apps](https://t.me/qpomelo_apps)
-*   Mac & PC 平台上的视频播放器 (IINA、mpv、madVR、Infuse、Movist、VLC 等):[https://t.me/VideoPlayerAndDisplay](https://t.me/VideoPlayerAndDisplay)
 *   App Privacy Insights Official Group:[https://t.me/joinchat/66CSVhKAs3pmYTQ1](https://t.me/joinchat/66CSVhKAs3pmYTQ1)
 *   钛盘:[https://t.me/joinchat/nc7xna7GlBo5MjBl](https://t.me/joinchat/nc7xna7GlBo5MjBl)
 *   Filebox 官方群:[https://t.me/FileboxApp](https://t.me/FileboxApp)
@@ -1102,7 +928,6 @@ I am requesting for removal of account limitations.
 <a id="播客"></a>
 ### 播客
 *   一天世界:[https://t.me/ipn_yitianshijie](https://t.me/ipn_yitianshijie)
-*   ○△□（不鳥萬通讯）:[https://t.me/igiveafuck](https://t.me/igiveafuck)
 *   灭茶苦茶 听众群:[https://t.me/ipn_miechakucha](https://t.me/ipn_miechakucha)
 *   《内核恐慌》听众群:[https://t.me/pan_icu](https://t.me/pan_icu)
 *   博物志 听众群:[https://t.me/museelogue](https://t.me/museelogue)
@@ -1120,7 +945,6 @@ I am requesting for removal of account limitations.
 *   官方翻译支持群 English:[https://t.me/translation_en](https://t.me/translation_en)
 *   官方翻译支持群 简体中文 (聪聪):[https://t.me/translation_zhcncc](https://t.me/translation_zhcncc)
 *   官方翻译支持群 简体中文:[https://t.me/translation_zh_hans](https://t.me/translation_zh_hans)
-*   官方翻译支持群 简体中文 (@zh_CN 版):[https://t.me/translation_classic_zh_cn](https://t.me/translation_classic_zh_cn)
 *   官方翻译支持群 简体中文 (langCN):[https://t.me/translation_zhlangcn](https://t.me/translation_zhlangcn)
 *   官方翻译支持群 瓜体中文:[https://t.me/translation_duang_zh_hans](https://t.me/translation_duang_zh_hans)
 *   官方翻译支持群 繁体中文 (香港):[https://t.me/translation_zh_hant](https://t.me/translation_zh_hant)
@@ -1136,7 +960,6 @@ I am requesting for removal of account limitations.
 *   Telegram iOS Beta Testing:[https://t.me/tgiostests](https://t.me/tgiostests)
 *   Telegram iOS Talk:[https://t.me/TelegramiOStalk](https://t.me/TelegramiOStalk)
 *   Telegram Android Talk:[https://t.me/TelegramAndroidTalk](https://t.me/TelegramAndroidTalk)
-*   Telegram Alpha Talk:[https://t.me/tgalphachat](https://t.me/tgalphachat)
 *   TDLib chat:[https://t.me/tdlibchat](https://t.me/tdlibchat)
 *   Telegram X Android:[https://t.me/tgandroidtests](https://t.me/tgandroidtests)
 *   Telegram macOS:[https://t.me/macswift](https://t.me/macswift)
@@ -1152,7 +975,6 @@ I am requesting for removal of account limitations.
 *   分享好看的 Telegram 主题:[https://t.me/beautifultgtheme](https://t.me/beautifultgtheme)
 *   分享好看的 Telegram 主题:[https://t.me/MeowThemes](https://t.me/MeowThemes)
 *   Telegram Beta Chat:[https://t.me/tgbetachat](https://t.me/tgbetachat)
-*   Tentang Telegram:[https://t.me/tentangtelegram](https://t.me/tentangtelegram)
 *   Snowball Fight:[https://t.me/SnowballFight](https://t.me/SnowballFight)
 *   Instant View Platform Chat:[https://t.me/IVpublic](https://t.me/IVpublic)
 *   Telegram 新手問答區:[https://t.me/TGQNA](https://t.me/TGQNA)
@@ -1212,7 +1034,6 @@ I am requesting for removal of account limitations.
 *   WSB 华尔街中文社区:[https://t.me/WSBetsZH](https://t.me/WSBetsZH)
 *   华尔街日报 RSS:[https://t.me/wsj_rss](https://t.me/wsj_rss)
 *   Satoshi Street Bets 中本街社区:[https://t.me/SatoshiStreetBetsZH](https://t.me/SatoshiStreetBetsZH)
-*   tsuPro Talk:[https://t.me/tsuPorn](https://t.me/tsuPorn)
 *   想尽办法看电视:[https://t.me/joinchat/MgUQ3B1apkzq3sqVzTFP0A](https://t.me/joinchat/MgUQ3B1apkzq3sqVzTFP0A)
 *   一起充电群:[https://t.me/letsbuycharger](https://t.me/letsbuycharger)
 
@@ -1221,12 +1042,9 @@ I am requesting for removal of account limitations.
 
 *   Durov’s Channel（Telegram 创始人兼 CEO 的频道）:[https://t.me/durov](https://t.me/durov)
 *   Telegram 官方诈骗举报:[https://t.me/notoscam](https://t.me/notoscam)
-*   Telegram-zh_CN Project:[https://t.me/zh_CN](https://t.me/zh_CN)
-*   Telegram 简体中文:[https://t.me/tele_zh_cn](https://t.me/tele_zh_cn)
 *   Telegram 繁体中文:[https://t.me/Tele_zh_TW](https://t.me/Tele_zh_TW)
 *   Telegram News:[https://t.me/telegram](https://t.me/telegram)
 *   Telegram Tips:[https://t.me/TelegramTips](https://t.me/TelegramTips)
-*   Telegram Features:[https://t.me/features](https://t.me/features)
 *   Telegram Geeks:[https://t.me/geekschannel](https://t.me/geekschannel)
 *   Telegram Info English:[https://t.me/tginfoen](https://t.me/tginfoen)
 *   Telegram Info:[https://t.me/tginfo](https://t.me/tginfo)
@@ -1236,7 +1054,6 @@ I am requesting for removal of account limitations.
 *   Telegram Stable Releases:[https://t.me/tgstable](https://t.me/tgstable)
 *   Telegram Beta:[https://t.me/tgbeta](https://t.me/tgbeta)
 *   Telegram X:[https://t.me/tgx_android](https://t.me/tgx_android)
-*   Telegram Beta Blog:[https://t.me/tgrambeta](https://t.me/tgrambeta)
 *   Telegram Designers:[https://t.me/designers](https://t.me/designers)
 *   Telegram Contests:[https://t.me/contest](https://t.me/contest)
 *   Telegram Memes:[https://t.me/MemesTelegram](https://t.me/MemesTelegram)
@@ -1245,7 +1062,6 @@ I am requesting for removal of account limitations.
 *   Katalog Telegram:[https://t.me/katalogtelegram](https://t.me/katalogtelegram)
 *   Telegram iOS Beta Slots:[https://t.me/tgslots](https://t.me/tgslots)
 *   Telegram Blog Secrets:[https://t.me/tgblog_secrets](https://t.me/tgblog_secrets)
-*   Telegram Censorship Report:[https://t.me/TCReport](https://t.me/TCReport)
 *   durov_russia:[https://t.me/durov_russia](https://t.me/durov_russia)
 *   tgx_android_translate:[https://t.me/tgx_android_translate](https://t.me/tgx_android_translate)
 *   desktop:[https://t.me/desktop](https://t.me/desktop)
@@ -1271,21 +1087,12 @@ I am requesting for removal of account limitations.
 *   videomessages:[https://t.me/videomessages](https://t.me/videomessages)
 *   Transparency:[https://t.me/Transparency](https://t.me/Transparency)
 *   virus:[https://t.me/virus](https://t.me/virus)
-*   Telegram 新手指南:[https://t.me/newbie_guide](https://t.me/newbie_guide)
 *   Telegram 种植园:[https://t.me/TelePlanting](https://t.me/TelePlanting)
-*   Telegram 新手入口:[https://t.me/StartTG](https://t.me/StartTG)
 *   Desktop Themes Channel:[https://t.me/themes](https://t.me/themes)
 *   Telegram Desktop Themes:[https://t.me/desktopThemes](https://t.me/desktopThemes)
-*   Telegram Themes:[https://t.me/themechannel](https://t.me/themechannel)
-*   Telegram Themes:[https://t.me/themeschannel](https://t.me/themeschannel)
-*   rThemes:[https://t.me/rThemes](https://t.me/rThemes)
-*   ThemeTelegram X:[https://t.me/ThemeTelegram_X](https://t.me/ThemeTelegram_X)
 *   Android Themes Channel:[https://t.me/AndroidThemes](https://t.me/AndroidThemes)
-*   Telegram Theme By Shana:[https://t.me/ShanaThemes](https://t.me/ShanaThemes)
-*   Cancer Themes:[https://t.me/cancerthemes](https://t.me/cancerthemes)
 *   VANILLA TELEGRAM THEMES:[https://t.me/VanillaTG](https://t.me/VanillaTG)
 *   Telegram Stickers:[https://t.me/TgSticker](https://t.me/TgSticker)
-*   Telegram 新手频道:[https://t.me/newbie_tele](https://t.me/newbie_tele)
 *   Telegram 文言翻譯之官方頻道:[https://t.me/classical_chinese](https://t.me/classical_chinese)
 *   電報群組廣播:[https://t.me/FOCUSTELEGRAMGROUPLINK](https://t.me/FOCUSTELEGRAMGROUPLINK)
 *   電報新群推送:[https://t.me/linkpush](https://t.me/linkpush)
@@ -1293,18 +1100,15 @@ I am requesting for removal of account limitations.
 *   Telegreat Project:[https://t.me/Telegreat](https://t.me/Telegreat)
 *   Telegram Passport:[https://t.me/TelegramPassport](https://t.me/TelegramPassport)
 *   Plus Messenger official:[https://t.me/plusmsgr](https://t.me/plusmsgr)
-*   KeralaGram [Official]®:[https://t.me/KeralaGramChannel](https://t.me/KeralaGramChannel)
-*   Challegram:[https://t.me/Challegram](https://t.me/Challegram)
+*   KeralaGram [Official]:[https://t.me/KeralaGramChannel](https://t.me/KeralaGramChannel)
 *   X Plus Channel:[https://t.me/XPlus_Channel](https://t.me/XPlus_Channel)
 *   Nicegram:[https://t.me/nicegramapp](https://t.me/nicegramapp)
 *   Nicegram Dev:[https://t.me/nicegramdev](https://t.me/nicegramdev)
-*   捷报 News:[https://t.me/JieBaoNews](https://t.me/JieBaoNews)
 *   PagerMaid-Modify Update:[https://t.me/PagerMaid_Modify](https://t.me/PagerMaid_Modify)
 
 <a id="媒体"></a>
 ### 媒体
 
-*   Telegram 中文 NEWS:[https://t.me/YinxiangBiji_News](https://t.me/YinxiangBiji_News)
 *   阿里云盘发布频道:[https://t.me/Aliyundrive_Share_Channel](https://t.me/Aliyundrive_Share_Channel)
 *   Alist资源频道:[https://t.me/alistshare](https://t.me/alistshare)
 *   科技花（TestFlight）:[https://t.me/TestFlightCN](https://t.me/TestFlightCN)
@@ -1331,9 +1135,9 @@ I am requesting for removal of account limitations.
 *   zaobao.sg 早报 + 晚报 + 新明新闻:[https://t.me/zaobaosg](https://t.me/zaobaosg)
 *   PixelExperience - News:[https://t.me/PixelExperience](https://t.me/PixelExperience)
 *    Apple Nuts:[https://t.me/AppleNuts](https://t.me/AppleNuts)
-*    Apple Spyder 果蛛 🕷️:[https://t.me/AppleSpyder](https://t.me/AppleSpyder)
+*    Apple Spyder 果蛛 :[https://t.me/AppleSpyder](https://t.me/AppleSpyder)
 *   AppPie:[https://t.me/AppPie](https://t.me/AppPie)
-*   OnePlus™:[https://t.me/OnePlus](https://t.me/OnePlus)
+*   OnePlus:[https://t.me/OnePlus](https://t.me/OnePlus)
 *   程序员技术资源分享:[https://t.me/gotoshare](https://t.me/gotoshare)
 *   大虾的编程资源库 / 码农 / 程序员资源:[https://t.me/programmingsrchub](https://t.me/programmingsrchub)
 *   每日 AWESOME 观察:[https://t.me/awesomeopensource](https://t.me/awesomeopensource)
@@ -1382,7 +1186,6 @@ I am requesting for removal of account limitations.
 *   [合租通知] Netflix YouTube Spotify office365 Hbo Surge 美剧:[https://t.me/hezu2](https://t.me/hezu2)
 *   奈飞小铺:[https://t.me/netflix_bus](https://t.me/netflix_bus)
 *   奈菲影视:[https://t.me/nfnfgroup](https://t.me/nfnfgroup)
-*   4K 影视资源:[https://t.me/Remux_2160P](https://t.me/Remux_2160P)
 *   4K 影视屋 - 蓝光无损电影:[https://t.me/dianying4K](https://t.me/dianying4K)
 *   Emby 影视资源发布:[https://t.me/Plus_Movie_Best](https://t.me/Plus_Movie_Best)
 *   卷毛鼠 - 影视频道:[https://t.me/CurlyMouse](https://t.me/CurlyMouse)
@@ -1396,22 +1199,18 @@ I am requesting for removal of account limitations.
 *   逆风社:[https://t.me/nifengpress](https://t.me/nifengpress)
 *   新纪元 新闻中心:[https://t.me/xinjiyuan9](https://t.me/xinjiyuan9)
 *   吾爱资源 薅羊毛・资讯中心:[https://t.me/Pojieapp](https://t.me/Pojieapp)
-*   🎏「 彼岸情报🔎！」🎏薅羊毛情报见闻社:[https://t.me/BaccanoSoul](https://t.me/BaccanoSoul)
+*   「 彼岸情报！」薅羊毛情报见闻社:[https://t.me/BaccanoSoul](https://t.me/BaccanoSoul)
 *   此岸情报局:[https://t.me/JustReformation](https://t.me/JustReformation)
-*   频道🏆资源福利分享:[https://t.me/freemorebest](https://t.me/freemorebest)
-*   推特|OnlyFans女菩萨:[https://t.me/xnvpux](https://t.me/xnvpux)
+*   频道资源福利分享:[https://t.me/freemorebest](https://t.me/freemorebest)
 *   Google Play 限免信息:[https://t.me/playsales](https://t.me/playsales)
 *   扫地僧笔记:[https://t.me/lover_links](https://t.me/lover_links)
 *   Science:[https://t.me/science](https://t.me/science)
-*   Gif Center:[https://t.me/gifcenter](https://t.me/gifcenter)
 *   Wallpapers:[https://t.me/AR72014](https://t.me/AR72014)
 *   Wallpapers/Обои:[https://t.me/EZwalls](https://t.me/EZwalls)
-*   Wallpapers By Arthwork:[https://t.me/arthwork](https://t.me/arthwork)
 *   Wallpapers And Art:[https://t.me/pfff_wall](https://t.me/pfff_wall)
 *   壁纸 wallpapers:[https://t.me/bizhi123](https://t.me/bizhi123)
 *   Hk3ToN:[https://t.me/Hk3To](https://t.me/Hk3To)
-*   Wallpaper@Winn 手工壁纸分享:[https://t.me/WallpaperWinn](https://t.me/WallpaperWinn)
-*   最美壁纸 © 极简派:[https://t.me/yidu520](https://t.me/yidu520)
+*   最美壁纸  极简派:[https://t.me/yidu520](https://t.me/yidu520)
 *   iWallpaper PC:[https://t.me/iWallpaperPC](https://t.me/iWallpaperPC)
 *   Dynamic Wallpaper Club:[https://t.me/dynamicwallpaperclub](https://t.me/dynamicwallpaperclub)
 *   Tech Guide:[https://t.me/TechGuide](https://t.me/TechGuide)
@@ -1431,7 +1230,6 @@ I am requesting for removal of account limitations.
 *   少数人知道的消息:[https://t.me/csrinfo](https://t.me/csrinfo)
 *   科技圈的日常:[https://t.me/misakatech](https://t.me/misakatech)
 *   免費資源網路社群 Free Group:[https://t.me/Free_Group](https://t.me/Free_Group)
-*   好物・羊毛收割机:[https://t.me/ZH_wool](https://t.me/ZH_wool)
 *   Λ-Reading:[https://t.me/GoReading](https://t.me/GoReading)
 *   网络安全中心:[https://t.me/tgdailigg](https://t.me/tgdailigg)
 *   iOS 越狱插件更新信息:[https://t.me/Jailbreak_Tweaks](https://t.me/Jailbreak_Tweaks)
@@ -1439,7 +1237,6 @@ I am requesting for removal of account limitations.
 *   Cydia Updates:[https://t.me/cydiaupdate](https://t.me/cydiaupdate)
 *   Spotify News:[https://t.me/spotifynews](https://t.me/spotifynews)
 *   全网福利收集:[https://t.me/AlltheChannel](https://t.me/AlltheChannel)
-*   IT 那点事:[https://t.me/InternetNewsCN](https://t.me/InternetNewsCN)
 *   即刻精选:[https://t.me/jike_collection](https://t.me/jike_collection)
 *   机场防御测压实验室:[https://t.me/ssrcy](https://t.me/ssrcy)
 *   XDDOS 压力测试:[https://t.me/xddos2](https://t.me/xddos2)
@@ -1448,11 +1245,10 @@ I am requesting for removal of account limitations.
 *   Cloudflare 在中国频道:[https://t.me/Cloudflare_CN](https://t.me/Cloudflare_CN)
 *   PT 资讯频道:[https://t.me/privatetrackernews](https://t.me/privatetrackernews)
 *   Iyouport:[https://t.me/iyouport](https://t.me/iyouport)
-*   o1xhack & friends🥤 分享 思考 科技 生活:[https://t.me/o1xinsight](https://t.me/o1xinsight)
+*   o1xhack & friends 分享 思考 科技 生活:[https://t.me/o1xinsight](https://t.me/o1xinsight)
 *   Newlearner の自留地:[https://t.me/NewlearnerChannel](https://t.me/NewlearnerChannel)
 *   Awesome Collection:[https://t.me/awesome_collection](https://t.me/awesome_collection)
 *   Picacomic News:[https://t.me/PicACG](https://t.me/PicACG)
-*   Apple Tech News:[https://t.me/appletechnews](https://t.me/appletechnews)
 *   Android Weekly Update:[https://t.me/update4weekly](https://t.me/update4weekly)
 *   码力全开工作室:[https://t.me/maliquankai](https://t.me/maliquankai)
 *   数字移民:[https://t.me/shuziyimin](https://t.me/shuziyimin)
@@ -1471,19 +1267,15 @@ I am requesting for removal of account limitations.
 *   韩国 中央日报:[https://t.me/korea_rss](https://t.me/korea_rss)
 *   日本 日经中文网:[https://t.me/jp_rss](https://t.me/jp_rss)
 *   台湾香港 当地日报:[https://t.me/ttww_rss](https://t.me/ttww_rss)
-*   每日早间新闻:[https://t.me/zaobaoNews](https://t.me/zaobaoNews)
 *   经济信息联播:[https://t.me/eco_cn](https://t.me/eco_cn)
 *   Learn SwiftUI:[https://t.me/learnswiftui](https://t.me/learnswiftui)
 *   媒奇葩说:[https://t.me/mtalk](https://t.me/mtalk)
-*   看理想 vistopia:[https://t.me/ikanlixiang](https://t.me/ikanlixiang)
-*   Streaming Link Station:[https://t.me/streaming_link_station](https://t.me/streaming_link_station)
 *   Wolley News:[https://t.me/wolleynews](https://t.me/wolleynews)
 *   Justf News:[https://t.me/justfNew](https://t.me/justfNew)
 *   Hacker News:[https://t.me/hacker_news_feed](https://t.me/hacker_news_feed)
 *   NewMobileLife:[https://t.me/newmobilelife](https://t.me/newmobilelife)
 *   國家地理雜誌 中文版:[https://t.me/natgeomedia](https://t.me/natgeomedia)
 *   你有一个打折需要了解:[https://t.me/SteamNy](https://t.me/SteamNy)
-*   Emby 全能服务器体验（嘎鱼饭）:[https://t.me/gayufan](https://t.me/gayufan)
 *   Trending Stickers:[https://t.me/TrendingStickers](https://t.me/TrendingStickers)
 *   KAIX.IN:[https://t.me/kaix_in](https://t.me/kaix_in)
 *   TSBBLOG:[https://t.me/tsbblog](https://t.me/tsbblog)
@@ -1491,16 +1283,11 @@ I am requesting for removal of account limitations.
 *   每日一歌:[https://t.me/dailymusich](https://t.me/dailymusich)
 *   音乐世界:[https://t.me/lumingguandj](https://t.me/lumingguandj)
 *   中文社科讲座资讯:[https://t.me/chwebinars](https://t.me/chwebinars)
-*   【ZERO】安全运营（DevSecOps）:[https://t.me/zero_devsecops](https://t.me/zero_devsecops)
-*   小报频道:[https://t.me/FQnews](https://t.me/FQnews)
 *   维生素 E:[https://t.me/vitamineEpodcast](https://t.me/vitamineEpodcast)
-*   Beta News:[https://t.me/appbetanews](https://t.me/appbetanews)
-*   geekhub 苹果团:[https://t.me/geekhub_com](https://t.me/geekhub_com)
-*   Hardcore English Channel:[https://t.me/hardcorengch](https://t.me/hardcorengch)
 *   TikTok 抖音短视频:[https://t.me/TiktokA3](https://t.me/TiktokA3)
 *   阿里云盘:[https://t.me/YunPanPan](https://t.me/YunPanPan)
 *   阿里云盘资源发布频道:[https://t.me/shareAliyun](https://t.me/shareAliyun)
-*   二手🐴:[https://t.me/SecHorse](https://t.me/SecHorse)
+*   二手:[https://t.me/SecHorse](https://t.me/SecHorse)
 *   用爱发电俱乐部:[https://t.me/NotionFans](https://t.me/NotionFans)
 
 
@@ -1509,7 +1296,6 @@ I am requesting for removal of account limitations.
 *   频道 / 群组 / 机器人分享:[https://t.me/hao123f](https://t.me/hao123f)
 *   Animated Stickers:[https://t.me/AnimatedStickers](https://t.me/AnimatedStickers)
 *   Animated Emojis:[https://t.me/AnimatedEmojis](https://t.me/AnimatedEmojis)
-*   本土創作的貼圖:[https://t.me/LocalStickers](https://t.me/LocalStickers)
 *   Stickers Channel:[https://t.me/stickersChannel](https://t.me/stickersChannel)
 *   ACG Stickers:[https://t.me/ACGStickers](https://t.me/ACGStickers)
 *   TestFlight News:[https://t.me/testflights](https://t.me/testflights)
@@ -1549,7 +1335,6 @@ I am requesting for removal of account limitations.
 *   Kindle 特价书:[https://t.me/KindleBookDeals](https://t.me/KindleBookDeals)
 *   亚马逊 Amazon 每日热销、降价榜:[https://t.me/amazonhotevery](https://t.me/amazonhotevery)
 *   Amazon 降价信息:[https://t.me/amazondrop](https://t.me/amazondrop)
-*   Premium 🇵 🇷 🇴💀:[https://t.me/Premiumpro](https://t.me/Premiumpro)
 *   饭否每日精选:[https://t.me/fanfou_daily](https://t.me/fanfou_daily)
 *   饭否每周精选:[https://t.me/fanfou_weekly](https://t.me/fanfou_weekly)
 *   Scale system:[https://t.me/scalesystem](https://t.me/scalesystem)
@@ -1557,21 +1342,17 @@ I am requesting for removal of account limitations.
 *   Inbox 收集箱:[https://t.me/inbox_all](https://t.me/inbox_all)
 *   冷眼向洋:[https://t.me/lengyanxiangyang](https://t.me/lengyanxiangyang)
 *   Dribbble Popular Design 每日流行设计:[https://t.me/designtaalk](https://t.me/designtaalk)
-*   Google Voice 靓号:[https://t.me/voice_google](https://t.me/voice_google)
 *   看看就好:[https://t.me/swiminthedream](https://t.me/swiminthedream)
 *   荔枝木:[https://t.me/lychee_wood](https://t.me/lychee_wood)
 *   每日摄影观察:[https://t.me/cnphotog_collect](https://t.me/cnphotog_collect)
 *   GroupOwnerBots:[https://t.me/GroupOwnerBots](https://t.me/GroupOwnerBots)
 *   一休儿的哲学讲座:[https://t.me/yixiuer](https://t.me/yixiuer)
 *   小破不入渠:[https://t.me/forwardlikehell](https://t.me/forwardlikehell)
-*   Netflix 高分好剧推介:[https://t.me/NetflixFans](https://t.me/NetflixFans)
 *   Netflix 影片介绍:[https://t.me/NetflixFirst](https://t.me/NetflixFirst)
-*   RARTV:[https://t.me/rartv](https://t.me/rartv)
 *   财经快讯:[https://t.me/fnnew](https://t.me/fnnew)
 *   黑洞资源共享:[https://t.me/tieliu](https://t.me/tieliu)
 *   SitandRelax’s Channel~NSFW:[https://t.me/SitandRelaxLabs](https://t.me/SitandRelaxLabs)
 *   Jerry Zhāng 的频道:[https://t.me/JerryZhang](https://t.me/JerryZhang)
-*   SaoDaye - TG 频道:[https://t.me/infosaodaye](https://t.me/infosaodaye)
 *   EMK Public Channel:[https://t.me/JacobEMK](https://t.me/JacobEMK)
 *   摄神取念:[https://t.me/Legolimens](https://t.me/Legolimens)
 *   For Work 系列 - 梗频道:[https://t.me/JISFW](https://t.me/JISFW)
@@ -1588,13 +1369,12 @@ I am requesting for removal of account limitations.
 *   Foolish TraceWind:[https://t.me/FoolishTraceWind](https://t.me/FoolishTraceWind)
 *   物与民胞:[https://t.me/unicorn4kk](https://t.me/unicorn4kk)
 *   DLK 搞笑趣闻情报站:[https://t.me/dlkqingbaozhan](https://t.me/dlkqingbaozhan)
-*   毒奶频道 🅥 limboPro.xyz:[https://t.me/limboprossr](https://t.me/limboprossr)
+* 毒奶频道 limboPro.xyz:[https://t.me/limboprossr](https://t.me/limboprossr)
 *   OurBits RSS 频道:[https://t.me/OurBits_RSS](https://t.me/OurBits_RSS)
 *   ZUOLUOTV 官方频道:[https://t.me/zuoluotvofficial](https://t.me/zuoluotvofficial)
 *   不求甚解:[https://t.me/fakeye](https://t.me/fakeye)
 *   煎蛋无聊图:[https://t.me/jiandan_bored](https://t.me/jiandan_bored)
 *   上班划水之沙雕图:[https://t.me/goworkbitch](https://t.me/goworkbitch)
-*   美图与沙雕:[https://t.me/shadiaotu](https://t.me/shadiaotu)
 *   心惊报:[https://t.me/xinjingdaily](https://t.me/xinjingdaily)
 *   微博热搜:[https://t.me/weibo_hot](https://t.me/weibo_hot)
 *   土味生活:[https://t.me/tuweishenghuo](https://t.me/tuweishenghuo)
@@ -1610,17 +1390,16 @@ I am requesting for removal of account limitations.
 *   Rachel 碎碎念:[https://t.me/RachelBlahblah](https://t.me/RachelBlahblah)
 *   Rachel 的消息发布站点:[https://t.me/RachelNotice](https://t.me/RachelNotice)
 *   Telegram China News:[https://t.me/tgchinanews](https://t.me/tgchinanews)
-*   📊 Polls Channel:https://t.me/polls_channel
+*    Polls Channel:https://t.me/polls_channel
 *   浅影随想:[https://t.me/lightFantasy](https://t.me/lightFantasy)
 *   杂物:[https://t.me/zaawuu](https://t.me/zaawuu)
 *   螺莉莉的黑板报:[https://t.me/im_RORIRI](https://t.me/im_RORIRI)
-*   锤子🔨丨网球🎾丨圈❎:[https://t.me/ThorHCC](https://t.me/ThorHCC)
+*   锤子丨网球丨圈:[https://t.me/ThorHCC](https://t.me/ThorHCC)
 *   APPDO 数字生活指南:[https://t.me/appdodo](https://t.me/appdodo)
 *   资源垃圾佬:[https://t.me/allfree123](https://t.me/allfree123)
 *   老梁故事汇:[https://t.me/Laoliang666](https://t.me/Laoliang666)
 *   科学上网资源整合:[https://t.me/ysl_channel](https://t.me/ysl_channel)
 *   自留 𝙘𝙝𝙖𝙣𝙣𝙚𝙡 > 𝙢𝙖𝙞𝙘𝙤𝙤 / 𝙍𝙪𝙡𝙚𝙨:[https://t.me/who_channel](https://t.me/who_channel)
-*   美剧←→blahblah (& etc.):[https://t.me/mytvseries](https://t.me/mytvseries)
 *   All About RSS:[https://t.me/aboutrss](https://t.me/aboutrss)
 *   NS 新闻转报:[https://t.me/SwitchNewCN](https://t.me/SwitchNewCN)
 *   rynco libkadence:[https://t.me/rynif](https://t.me/rynif)
@@ -1657,11 +1436,11 @@ I am requesting for removal of account limitations.
 *   Matters 閲讀精選:[https://t.me/MattersHub](https://t.me/MattersHub)
 *   灵感库:[https://t.me/uselessideas](https://t.me/uselessideas)
 *   中国纪录片:[https://t.me/chinesedocumentary](https://t.me/chinesedocumentary)
-*   👁‍🗨耳目💬:[https://t.me/earsandeyes](https://t.me/earsandeyes)
+*   耳目:[https://t.me/earsandeyes](https://t.me/earsandeyes)
 *   重灌狂人:[https://t.me/briian](https://t.me/briian)
 *   电报障害:[https://t.me/poorRideoReception](https://t.me/poorRideoReception)
-*   莼🐔8️⃣混:[https://t.me/eessej](https://t.me/eessej)
-*   📣文宣中国📣:[https://t.me/VoiceofCN](https://t.me/VoiceofCN)
+*   莼混:[https://t.me/eessej](https://t.me/eessej)
+*   文宣中国:[https://t.me/VoiceofCN](https://t.me/VoiceofCN)
 *   一方天地:[https://t.me/world2us](https://t.me/world2us)
 *   R.O.D.:[https://t.me/read_or_dead](https://t.me/read_or_dead)
 *   人间指南:[https://t.me/renjianzhinan_channel](https://t.me/renjianzhinan_channel)
@@ -1687,7 +1466,6 @@ I am requesting for removal of account limitations.
 *   托尔随便拆拆:[https://t.me/TooruTeardowns](https://t.me/TooruTeardowns)
 *   一个自由的画室 (大概):[https://t.me/free_stusio](https://t.me/free_stusio)
 *   一个无聊透顶的频道 (大概）:[https://t.me/justAboringchannel](https://t.me/justAboringchannel)
-*   ctlee61 Preview:[https://t.me/hictlee61](https://t.me/hictlee61)
 *   傅 Sir 的船新世界:[https://t.me/newworldviafu](https://t.me/newworldviafu)
 *   Lymbo@碎碎念:[https://t.me/lymbo_chatting](https://t.me/lymbo_chatting)
 *   无籽水稻种植基地:[https://t.me/seedless_channel](https://t.me/seedless_channel)
@@ -1724,9 +1502,7 @@ I am requesting for removal of account limitations.
 *   馒头的日常:[https://t.me/xiao_man_tou](https://t.me/xiao_man_tou)
 *   Kartoshka:[https://t.me/sweet_kartoshka](https://t.me/sweet_kartoshka)
 *   小岛电波:[https://t.me/biubiubiuchat](https://t.me/biubiubiuchat)
-*   水水水博物馆:[https://t.me/water_water_water_2077](https://t.me/water_water_water_2077)
 *   深夜电台：武志红心理学【完结】:[https://t.me/wuzhihongxinlixue](https://t.me/wuzhihongxinlixue)
-*   卖女孩的杂货铺:[https://t.me/mxbababa2020](https://t.me/mxbababa2020)
 *   知音:[https://t.me/Musiccnchannel](https://t.me/Musiccnchannel)
 *   云上报刊亭:[https://t.me/magazinesclub](https://t.me/magazinesclub)
 *   ASMR 优质分享:[https://t.me/asmrforme](https://t.me/asmrforme)
@@ -1737,7 +1513,6 @@ I am requesting for removal of account limitations.
 *   日常人间观察:[https://t.me/hayami_kiraa](https://t.me/hayami_kiraa)
 *   In The Flux:[https://t.me/intheflux](https://t.me/intheflux)
 *   無逸齋隨筆:[https://t.me/todayread](https://t.me/todayread)
-*   落枕电波:[https://t.me/Bakage1016](https://t.me/Bakage1016)
 *   屏浅隐狱:[https://t.me/peopleofscreen](https://t.me/peopleofscreen)
 *   擅长搜索的高木同学:[https://t.me/gaomutongxue](https://t.me/gaomutongxue)
 *   开源社区频道:[https://t.me/opencfdchannel](https://t.me/opencfdchannel)
@@ -1747,10 +1522,10 @@ I am requesting for removal of account limitations.
 *   吴说区块链:[https://t.me/wublock](https://t.me/wublock)
 *   币圈快讯:[https://t.me/btcnewsdaily](https://t.me/btcnewsdaily)
 *   快讯猎手（重要版）:[https://t.me/zhongyaokuaixun](https://t.me/zhongyaokuaixun)
-*   Find Blog👁发现博客:[https://t.me/findblog](https://t.me/findblog)
+*   Find Blog发现博客:[https://t.me/findblog](https://t.me/findblog)
 *   苍穹の下・SKY 的 Blog:[https://t.me/blueskyxnblog](https://t.me/blueskyxnblog)
 *   瞎玩菌:[https://t.me/blindgamer](https://t.me/blindgamer)
-*   Tesla China 🅥:[https://t.me/Teslacn](https://t.me/Teslacn)
+* Tesla China :[https://t.me/Teslacn](https://t.me/Teslacn)
 
 ##### 机器人 Bot
 
@@ -1785,10 +1560,8 @@ I am requesting for removal of account limitations.
 *   [超级索引](https://t.me/hao1234bot) Telegram 中文群组频道搜索机器人
 *   [TGCN - 群组频道狐](https://t.me/zh_groups_bot) Telegram 中文群组频道搜索机器人
 *   [超级搜索](https://t.me/So1234Bot) Telegram 中文群组频道搜索机器人
-*   [新频道群组导航](https://t.me/groups_cnbot) 新频道群组导航
 *   [Translate Father](https://t.me/TranslateFather_bot) 翻译消息
 *   [Yandex.Translate](https://t.me/YTranslateBot) 翻译消息
-*   [Language Translator](https://t.me/ang_translate_bot) 翻译消息
 *   [中英翻譯 (English Chinese (Mandarin) translation)](https://t.me/en_to_tw_bot) 翻译消息
 *   [Sticker To GIF](https://t.me/Sticker2GIFBot) 贴纸下载，支持动态贴纸
 *   [Sticker Downloader](https://t.me/Stickerdownloadbot) 贴纸下载
@@ -1798,7 +1571,7 @@ I am requesting for removal of account limitations.
 *   [ControllerBot](https://t.me/ControllerBot) Awesome bot for channel owners that helps you to create rich posts, view stats and more.
 *   [vote](https://t.me/vote) 投票机器人，新建一个投票发布在群里，每一次投票都是实时显示结果的，结果会以十分直观的方式展示
 *   [PTRankBot](https://t.me/PTRankBot) 可以帮助你搜索和分享 iOS/macOS 应用，只需要在聊天框输入 @PTRankBot 和关键字，等待几秒就会出现搜索结果。支持命令查看 Store 各种排名，如 /top_free 查看每周免费排行榜
-*   [ehForwarderBot](https://t.me/EFBSupport) ehForwarderBot 能够将微信和 Telegram 连接在一起，你可以在 Telegram 上收发微信消息，详情查看:[https://meta.appinn.net/t/efb-v2-telegram-docker/10888](https://meta.appinn.net/t/efb-v2-telegram-docker/10888).GitHub 地址: [https://github.com/blueset/ehForwarderBot](https://github.com/blueset/ehForwarderBot)
+*   ehForwarderBot 能够将微信和 Telegram 连接在一起，你可以在 Telegram 上收发微信消息，详情查看:[https://meta.appinn.net/t/efb-v2-telegram-docker/10888](https://meta.appinn.net/t/efb-v2-telegram-docker/10888).GitHub 地址: [https://github.com/blueset/ehForwarderBot](https://github.com/blueset/ehForwarderBot)
 *   [AirPollution_Bot](https://t.me/AirPollution_Bot) 查询空气质量 (AQI), 数据来源为 aqicn.org, 比如发送 “/aqi 成都” 就会立即返回你成都的空气质量
 *   [temp_mail_bot](https://t.me/temp_mail_bot) 有效期 10 分钟临时邮箱服务，当你想要临时注册一个网站的账号时就可以用这种临时邮箱服务，避免自己的邮箱泄露也免于各种垃圾广告骚扰
 *   [utubebot](https://t.me/utubebot) YouTube 视频下载或者音频转换服务，把 YouTube 的链接发过去它就会帮你转换格式并为你提供文件，便于你下载此视频
@@ -1815,15 +1588,10 @@ I am requesting for removal of account limitations.
 *   [tgLotteryBot](https://t.me/tgLotteryBot) 抽奖机器人
 *   [sauweenbot](https://t.me/sauweenbot) 一个中文群组管理机器人，内置一些全中文得简单操作
 *   [letmebot](https://t.me/letmebot) Teach those pricks how to use a search engine properly.
-*   [Doge Bot](https://t.me/jpg_dog_bot) JPG.DOG 的上线 Doge Bot 图床机器人，只需私聊发送图片，即可自动上传图床并返回链接！
 *   [areply_bot](https://t.me/areply_bot) 自动解除频道消息在群组的同步置顶，附带群组日常维护常用小功能
-*   [WuhanPneumoniaBot](https://t.me/WuhanPneumoniaBot) 武汉新型冠状病毒感染肺炎查询
 *   [haoyybot](https://t.me/haoyybot) 歌曲音乐搜索机器人，输入歌曲名或者歌手名，把 TG 变成音乐播放器！
-*   [🎵 Music Downloader](https://t.me/MusicDownloaderRobot) Spotify 音乐下载
+*   [ Music Downloader](https://t.me/MusicDownloaderRobot) Spotify 音乐下载
 *   [SangMataInfo_bot](https://t.me/SangMataInfo_bot) 群成员更改名称通知提醒
-*   [zlibrary](https://t.me/zlibrarybot) 搜书机器人
-*   [Nexus Search](https://t.me/libgen_scihub_bot) 搜书机器人
-*   [BookDown](https://t.me/bookdownbot) 搜书机器人
 *   [File Converter](https://t.me/newfileconverterbot) 格式转换:azw3 or mobi to epub
 *   [Send to Kindle](https://t.me/Send2KindleBot) Send to Kindle Bot
 *   [InstantViewBot](https://t.me/CorsaBot) 可以把文章都生成支持 Instant View
@@ -1835,9 +1603,7 @@ I am requesting for removal of account limitations.
 *   [CommentBot](https://t.me/bakalztbot) 频道消息添加点赞和评论按钮
 *   [Like and Comment](https://t.me/LikeComBot) 频道消息添加点赞和评论按钮
 *   [Channel Helper](https://t.me/jogle_channel_bot) 频道消息添加点赞和评论按钮
-*   [septs_autoclean_bot](https://t.me/septs_autoclean_bot) 频道助手
 *   [tgcnjoincaptchabot](https://t.me/tgcnjoincaptchabot) TGCN-CAPTCHA 加群验证
-*   [Jqs7ZweiBot](https://t.me/Jqs7ZweiBot) 加群验证
 *   [Captchat_Bot](https://t.me/Captchat_Bot) 加群验证
 *   [WatchDoorBot](https://t.me/WatchDoorBot) 加群验证
 *   [WooMaiBot](https://t.me/WooMaiBot) 加群验证
@@ -2108,126 +1874,60 @@ I am requesting for removal of account limitations.
 | 板块 / 分类 | Telegram                                                    | 标签         | 简介               |
 | ------- | ----------------------------------------------------------- | ---------- | ---------------- |
 | 交易所     | [Binance 中文群](https://t.me/BinanceChinese)                  | 官方         | 币安官方中文讨论与公告      |
-| 交易所     | [OKX 中文社区](https://t.me/OKXOfficialChinese)                 | 官方         | OKX 官方中文社群       |
-| 交易所     | [HTX 中文群](https://t.me/HuobiGlobalChinese)                  | 官方         | HTX（原 Huobi）中文社区 |
-| 交易所     | [Gate 中文](https://t.me/Gateio_Chinese)                      | 官方         | Gate.io 中文群      |
 | 交易所     | [KuCoin 中文](https://t.me/KuCoinChinese)                     | 官方         | KuCoin 交流与活动     |
 | 交易所     | [MEXC 中文](https://t.me/MEXCzh)                              | 官方         | MEXC 中文社群        |
-| 交易所     | [Bitget 中文](https://t.me/BitgetOfficialCN)                  | 官方         | Bitget 期货交易中文群   |
-| 交易所     | [Bybit 中文](https://t.me/BybitChinese)                       | 官方         | Bybit 官方讨论       |
 | 交易所     | [LBank 中文](https://t.me/LBank_CN)                           | 官方         | LBank 交易所中文群     |
 | 交易所     | [ProEX 中文](https://t.me/ProEX_CN)                           | 官方         | ProEX 讨论         |
 | 交易所     | [Coinlist 中文](https://t.me/CoinlistCN)                      | 官方         | Coinlist 打新讨论    |
 | 交易所     | [Bitmart 中文](https://t.me/Bitmart_CN)                       | 官方         | Bitmart 交流       |
-| 交易所     | [BingX 中文](https://t.me/BingXCN)                            | 官方         | BingX 社群         |
-| 交易所     | [Hotbit 中文](https://t.me/Hotbit_CN)                         | 官方         | Hotbit 社群        |
 | 交易所     | [WhiteBIT 中文](https://t.me/WhiteBIT_CN)                     | 官方         | WhiteBIT 讨论      |
-| 交易所     | [ZB 中文](https://t.me/ZBCh)                                  | 官方         | ZB.com 中文群       |
-| 交易所     | [Bitrue 中文](https://t.me/BitrueChinese)                     | 官方         | Bitrue 社群        |
 | 交易所     | [Pionex 中文](https://t.me/PionexCN)                          | 官方         | Pionex 网格交易      |
-| 交易所     | [OKX API 中文](https://t.me/OKX_API_CN)                       | 技术         | OKX API 讨论       |
-| 交易所     | [Deribit 中文](https://t.me/DeribitCN)                        | 衍生品        | Deribit 期权交流     |
-| DeFi    | [DeFiCN](https://t.me/DeFiCN)                               | DeFi       | 综合 DeFi 讨论       |
-| DeFi    | [Uniswap 中文](https://t.me/UniswapCN)                        | DEX        | Uniswap 使用与治理    |
 | DeFi    | [Aave 中文](https://t.me/AaveCN)                              | 借贷         | Aave 借贷协议        |
-| DeFi    | [Curve 中文](https://t.me/CurveFinanceCN)                     | 稳定币        | Curve 流动性        |
 | DeFi    | [MakerDAO 中文](https://t.me/MakerDAO_CN)                     | 稳定币        | Maker 与 DAI      |
 | DeFi    | [PancakeSwap 中文](https://t.me/PancakeSwap_CN)               | BSC        | PancakeSwap      |
 | DeFi    | [Sushi 中文](https://t.me/SushiSwapCN)                        | DEX        | SushiSwap        |
-| DeFi    | [GMX 中文](https://t.me/GMXChinese)                           | 永续         | GMX 合约           |
-| DeFi    | [Compound 中文](https://t.me/CompoundCN)                      | 借贷         | Compound 协议      |
 | DeFi    | [Venus 中文](https://t.me/Venus_CN)                           | 借贷         | Venus 借贷         |
 | DeFi    | [dYdX 中文](https://t.me/dydxCN)                              | 合约         | dYdX 交易所         |
-| DeFi    | [Lido 中文](https://t.me/Lido_CN)                             | 质押         | Lido 流动质押        |
 | DeFi    | [Pendle 中文](https://t.me/Pendle_CN)                         | 收益         | Pendle 期限收益      |
 | DeFi    | [Stargate 中文](https://t.me/Stargate_CN)                     | 跨链         | Stargate 跨链桥     |
 | DeFi    | [Osmosis 中文](https://t.me/Osmosis_CN)                       | Cosmos     | Osmosis DEX      |
-| NFT     | [OpenSea 中文](https://t.me/OpenSea_CN)                       | NFT        | OpenSea 交流       |
 | NFT     | [Blur 中文](https://t.me/Blur_CN)                             | NFT        | Blur 竞价市场        |
-| NFT     | [Azuki 中文](https://t.me/Azuki_CN)                           | NFT        | Azuki 社群         |
-| NFT     | [YugaLabs 中文](https://t.me/YugaLabsCN)                      | NFT        | BAYC / Otherside |
-| NFT     | [PudgyPenguins 中文](https://t.me/Pudgy_CN)                   | NFT        | 小胖企鹅爱好者          |
-| NFT     | [ElementMarket 中文](https://t.me/ElementMarketCN)            | NFT        | Element 市场       |
-| NFT     | [NFTCN 社群](https://t.me/NFTCN)                              | NFT        | 综合 NFT 讨论        |
-| NFT     | [StepN 中文](https://t.me/StepN_official_CN)                  | NFT/GameFi | StepN 跑鞋         |
 | NFT     | [MagicEden 中文](https://t.me/MagicEdenCN)                    | NFT        | Solana NFT 市场    |
-| NFT     | [Loot 中文](https://t.me/Loot_CN)                             | NFT        | Loot 项目          |
 | Layer 2 | [zkSync 中文](https://t.me/zkSync_CN)                         | ZK         | zkSync 生态        |
-| Layer 2 | [StarkNet 中文](https://t.me/StarkNet_CN)                     | ZK         | StarkNet 技术      |
 | Layer 2 | [Optimism 中文](https://t.me/Optimism_CN)                     | Rollup     | Optimism 生态      |
-| Layer 2 | [Arbitrum 中文](https://t.me/ArbitrumCN)                      | Rollup     | Arbitrum 交流      |
 | Layer 2 | [Base 中文](https://t.me/BaseChain_CN)                        | Rollup     | Coinbase Base    |
-| Layer 2 | [Taiko 中文](https://t.me/Taiko_CN)                           | ZK         | Taiko 测试网        |
 | Layer 2 | [Linea 中文](https://t.me/LineaChinese)                       | ZK         | ConsenSys Linea  |
-| Layer 2 | [Scroll 中文](https://t.me/Scroll_ZK_CN)                      | ZK         | Scroll 生态        |
 | Layer 2 | [Manta 中文](https://t.me/Manta_CN)                           | ZK         | Manta Network    |
-| Layer 2 | [Metis 中文](https://t.me/MetisCN)                            | Rollup     | Metis DAO        |
 | GameFi  | [Axie Infinity 中文](https://t.me/AxieInfinityCN)             | GameFi     | Axie 游戏          |
-| GameFi  | [Gala Games 中文](https://t.me/GalaGamesCN)                   | GameFi     | Gala 生态          |
 | GameFi  | [Illuvium 中文](https://t.me/Illuvium_CN)                     | GameFi     | Illuvium RPG     |
-| GameFi  | [Star Atlas 中文](https://t.me/StarAtlasCN)                   | GameFi     | Star Atlas       |
 | GameFi  | [BigTime 中文](https://t.me/BigTime_CN)                       | GameFi     | Big Time MMO     |
-| GameFi  | [The Sandbox 中文](https://t.me/TheSandboxCN)                 | GameFi     | 元宇宙 Sandbox      |
 | GameFi  | [Mavia 中文](https://t.me/Mavia_CN)                           | GameFi     | Heroes of Mavia  |
 | GameFi  | [AlienWorlds 中文](https://t.me/AlienWorldsCN)                | GameFi     | Alien Worlds     |
 | GameFi  | [Yuliverse 中文](https://t.me/YuliverseCN)                    | GameFi     | AR+LBS 游戏        |
 | GameFi  | [Pixels 中文](https://t.me/Pixels_CN)                         | GameFi     | Pixels 农场        |
-| DAO     | [DAOhaus 中文](https://t.me/DAOhausCN)                        | DAO        | DAOhaus 治理       |
 | DAO     | [Gitcoin 中文](https://t.me/GitcoinCN)                        | DAO        | Gitcoin Grants   |
 | DAO     | [BitDAO 中文](https://t.me/BitDAO_CN)                         | DAO        | BitDAO 社群        |
 | DAO     | [ENS 中文](https://t.me/ENS_CN)                               | DAO        | 以太坊域名            |
-| DAO     | [FlamingoDAO 中文](https://t.me/FlamingoDAO_CN)               | DAO        | NFT 投资 DAO       |
-| 开发者     | [Web3DevCN](https://t.me/Web3DevSchool_CN)                  | 技术         | Web3 开发者学院       |
 | 开发者     | [Solidity 中文](https://t.me/Solidity_CN)                     | 技术         | Solidity 语言      |
-| 开发者     | [Substrate 中文](https://t.me/Substrate_CN)                   | 技术         | 波卡 Substrate     |
-| 开发者     | [Rust 区块链](https://t.me/Rust_Blockchain_CN)                 | 技术         | Rust+区块链         |
-| 开发者     | [Hardhat 中文](https://t.me/Hardhat_CN)                       | 技术         | Hardhat 工具       |
 | 开发者     | [ETH Shanghai Dev](https://t.me/ETHShanghai)                | 技术         | ETHShanghai 社群   |
-| 开发者     | [Chainlink 中文](https://t.me/Chainlink_CN)                   | Oracle     | Chainlink 预言机    |
-| 开发者     | [MoveLang 中文](https://t.me/MoveLang_CN)                     | 技术         | Move 语言          |
-| 开发者     | [WasmEdge 中文](https://t.me/WasmEdge_CN)                     | 技术         | WebAssembly      |
-| 开发者     | [Cosmos SDK 中文](https://t.me/CosmosSDK_CN)                  | 技术         | Cosmos SDK       |
-| 挖矿      | [Bitcoin 矿工中文](https://t.me/Bitcoin_Mining_CN)              | 矿业         | BTC 挖矿           |
-| 挖矿      | [Ethereum 矿工中文](https://t.me/EthMining_CN)                  | 矿业         | PoW 历史讨论         |
-| 挖矿      | [Filecoin 中文矿工](https://t.me/Filecoin_Miner_CN)             | 矿业         | FIL 存储矿工         |
 | 挖矿      | [Chia 矿工](https://t.me/ChiaCN)                              | 矿业         | Chia 农场          |
 | 挖矿      | [Kaspa 矿工中文](https://t.me/Kaspa_CN)                         | 矿业         | Kaspa GPU 挖矿     |
-| 媒体/研究   | [8BTC News 中文](https://t.me/BTCSuperGroup)                  | 媒体         | 巴比特新闻群           |
-| 媒体/研究   | [Odaily 星球日报](https://t.me/Odaily_CN)                       | 媒体         | 行业快讯             |
-| 媒体/研究   | [ChainCatcher 中文](https://t.me/ChainCatcher_CN)             | 媒体         | 链捕手社区            |
 | 媒体/研究   | [BlockBeats 中文](https://t.me/BlockBeats)                    | 媒体         | 深潮 TechFlow      |
-| 媒体/研究   | [Footprint Analytics 中文](https://t.me/FootprintAnalyticsCN) | 数据         | 数据洞察             |
 | 媒体/研究   | [PANews 中文](https://t.me/PANews_CN)                         | 媒体         | PANews 讨论        |
-| 媒体/研究   | [CoinVoice 中文](https://t.me/CoinVoiceCN)                    | 媒体         | CoinVoice        |
-| 媒体/研究   | [Foresight News 中文](https://t.me/ForesightNewsCN)           | 媒体         | ForesightNews    |
-| 媒体/研究   | [TechFlow 中文](https://t.me/TechFlowCN)                      | 媒体         | TechFlow         |
-| 媒体/研究   | [Decrypt 中文](https://t.me/Decrypt_CN)                       | 媒体         | Decrypt 中文频道     |
-| 交易信号    | [CryptoSignalsCN](https://t.me/CryptoSignalsCN)             | 信号         | 行情/策略            |
 | 交易信号    | [WhaleAlert 中文](https://t.me/WhaleAlertCN)                  | 监控         | 巨鲸转账             |
-| 交易信号    | [RAVEN Signals CN](https://t.me/RAVENSignalsCN)             | 信号         | RAVEN 策略         |
-| 交易信号    | [TrendMaster CN](https://t.me/TrendMasterCN)                | 信号         | 趋势跟踪             |
-| 交易信号    | [FutureNet 中文](https://t.me/FutureNet_CN)                   | 信号         | 合约策略             |
 
 ### 英文电报群
 | 板块 / 分类 | Telegram                                                 | 标签         | 简介               |
 | ------- | -------------------------------------------------------- | ---------- | ---------------- |
 | 交易所     | [Binance Exchange](https://t.me/binanceexchange)         | 官方         | 全球 Binance 主群    |
-| 交易所     | [Coinbase Official](https://t.me/Coinbase_Official)      | 官方         | Coinbase 英文社区    |
 | 交易所     | [OKX Global](https://t.me/okx_official)                  | 官方         | OKX 全球英文群        |
 | 交易所     | [Bybit English](https://t.me/BybitEnglish)               | 官方         | Bybit 交易者中心      |
 | 交易所     | [KuCoin Exchange](https://t.me/KuCoin_Exchange)          | 官方         | KuCoin 英文社群      |
 | 交易所     | [Gate.io Official](https://t.me/Gateio)                  | 官方         | Gate.io 全球群      |
-| 交易所     | [MEXC Global](https://t.me/MEXCGlobalOfficial)           | 官方         | MEXC 英文社群        |
 | 交易所     | [Bitget Global](https://t.me/BitgetEN)                   | 官方         | Bitget 英文群       |
 | 交易所     | [Deribit Exchange](https://t.me/deribit)                 | 衍生品        | 期权合约讨论           |
-| 交易所     | [Kraken Exchange](https://t.me/KrakenExchange)           | 官方         | Kraken 公告与讨论     |
-| 交易所     | [Bitstamp](https://t.me/BitstampOfficial)                | 官方         | Bitstamp 全球群     |
 | 交易所     | [BingX Global](https://t.me/BingXOfficial)               | 社交交易       | BingX 跟单社群       |
-| 交易所     | [BitMEX](https://t.me/BitMEXOfficial)                    | 期货         | BitMEX 社区        |
-| 交易所     | [Phemex](https://t.me/Phemex_English)                    | 期货         | Phemex 英文聊天      |
 | 交易所     | [WhiteBIT Global](https://t.me/WhiteBIT)                 | 官方         | WhiteBIT 讨论      |
-| DeFi    | [Uniswap](https://t.me/Uniswap)                          | DEX        | Uniswap 协议社区     |
-| DeFi    | [Aave](https://t.me/AaveOfficial)                        | 借贷         | Aave 治理与交流       |
 | DeFi    | [MakerDAO](https://t.me/makerDAOofficial)                | 稳定币        | DAI 社区           |
 | DeFi    | [Curve Finance](https://t.me/curvefi)                    | 稳定币交换      | Curve 讨论         |
 | DeFi    | [SushiSwap](https://t.me/sushiswap)                      | DEX        | SushiSwap 社区     |
@@ -2236,70 +1936,47 @@ I am requesting for removal of account limitations.
 | DeFi    | [dYdX](https://t.me/dydxofficial)                        | 永续         | dYdX 协议群         |
 | DeFi    | [Lido Finance](https://t.me/lidofinance)                 | 质押         | Lido 液态质押        |
 | DeFi    | [Pendle Finance](https://t.me/pendlefinance)             | 收益         | Pendle 收益分离      |
-| DeFi    | [Stargate Finance](https://t.me/StargateFinance)         | 跨链桥        | Stargate 跨链      |
 | DeFi    | [Yearn Finance](https://t.me/yearnfinance)               | 收益         | Yearn 保险库        |
 | DeFi    | [Balancer](https://t.me/balancerlabs)                    | AMM        | Balancer DAO     |
-| DeFi    | [Synthetix](https://t.me/synthetix_io)                   | 衍生品        | Synthetix 协议     |
-| DeFi    | [Radiant Capital](https://t.me/RadiantCapital)           | 借贷         | 跨链借贷 Radiant     |
 | NFT     | [OpenSea Official](https://t.me/opensea)                 | NFT        | OpenSea 市场       |
 | NFT     | [Blur.io](https://t.me/BlurExchange)                     | NFT        | Blur 竞价平台        |
-| NFT     | [Azuki Official](https://t.me/azukiofficial)             | NFT        | Azuki 持有者群       |
 | NFT     | [Yuga Labs / BAYC](https://t.me/bayc_official)           | NFT        | BAYC 社区          |
 | NFT     | [Pudgy Penguins](https://t.me/pudgypenguins)             | NFT        | Pudgy Penguins   |
 | NFT     | [Magic Eden](https://t.me/magicedenio)                   | NFT        | Solana NFT 市场    |
 | NFT     | [Parallel TCG](https://t.me/parallel)                    | NFT        | Parallel 卡牌游戏    |
-| NFT     | [Treasure DAO](https://t.me/treasure_dao)                | NFT/Game   | Treasure 生态      |
 | NFT     | [Loot Project](https://t.me/lootproject)                 | NFT        | Loot 冒险者         |
-| NFT     | [DG Pals](https://t.me/DGPals)                           | NFT/GameFi | DG Pals 宠物       |
 | Layer 2 | [zkSync Era](https://t.me/zksync)                        | ZK         | zkSync 主群        |
 | Layer 2 | [StarkNet](https://t.me/starknet)                        | ZK         | StarkNet 官方      |
 | Layer 2 | [Optimism](https://t.me/OptimismPortal)                  | Rollup     | Optimism 动态      |
-| Layer 2 | [Arbitrum Official](https://t.me/ArbitrumOfficial)       | Rollup     | Arbitrum 社区      |
 | Layer 2 | [Base Chain](https://t.me/base_chain)                    | Rollup     | Coinbase Base    |
-| Layer 2 | [Linea](https://t.me/linea_build)                        | ZK         | Linea 开发者        |
 | Layer 2 | [Scroll ZKP](https://t.me/scrollzkp)                     | ZK         | Scroll 社区        |
 | Layer 2 | [Mantle Network](https://t.me/mantlenetwork)             | Rollup     | Mantle DAO       |
-| Layer 2 | [Taiko Labs](https://t.me/taikolabs)                     | ZK         | Taiko 开发群        |
 | Layer 2 | [Metis DAO](https://t.me/MetisDAO)                       | Rollup     | Metis 生态         |
 | GameFi  | [Axie Infinity](https://t.me/axieinfinity)               | GameFi     | Axie 玩家群         |
 | GameFi  | [Gala Games](https://t.me/GalaGamesOfficial)             | GameFi     | Gala 生态          |
-| GameFi  | [Illuvium Official](https://t.me/illuviumio)             | GameFi     | Illuvium RPG     |
 | GameFi  | [Big Time](https://t.me/BigTimeOfficial)                 | GameFi     | BigTime MMO      |
-| GameFi  | [Star Atlas](https://t.me/staratlas)                     | GameFi     | Star Atlas 元宇宙   |
 | GameFi  | [The Sandbox](https://t.me/sandboxgame)                  | 元宇宙        | Sandbox 创作者      |
-| GameFi  | [Pixels Global](https://t.me/PixelsOnline)               | GameFi     | Pixels 农场        |
 | GameFi  | [Heroes of Mavia](https://t.me/HeroesOfMavia)            | GameFi     | Mavia 策略         |
-| GameFi  | [Alien Worlds](https://t.me/alienworldschat)             | GameFi     | Alien Worlds     |
 | GameFi  | [Yuliverse](https://t.me/Yuliverse)                      | GameFi     | AR+Web3 游戏       |
 | DAO     | [Gitcoin](https://t.me/gitcoinco)                        | 资助         | Gitcoin DAO      |
 | DAO     | [Bankless DAO](https://t.me/BanklessDAO)                 | 媒体         | Bankless 社区      |
 | DAO     | [Aragon DAO](https://t.me/aragonproject)                 | DAO        | Aragon 治理        |
 | DAO     | [ENS DAO](https://t.me/ensdomains)                       | 域名         | Ethereum 域名      |
 | DAO     | [BitDAO](https://t.me/bitdao_official)                   | 国库         | BitDAO 持有人       |
-| DAO     | [Flamingo DAO](https://t.me/flamingodao)                 | NFT        | 艺术投资 DAO         |
 | DAO     | [Moloch DAO](https://t.me/molochdao)                     | 资助         | ETH 资助 DAO       |
-| DAO     | [Friends With Benefits](https://t.me/fwbDAO)             | 社交         | FWB 成员群          |
 | DAO     | [LexDAO](https://t.me/lexdao)                            | 法律         | LexDAO 律师公会      |
-| DAO     | [PleasrDAO](https://t.me/pleasrdao)                      | 收藏         | PleasrDAO        |
 | 开发者     | [Ethereum Dev](https://t.me/ethdev)                      | 技术         | 以太坊开发者           |
-| 开发者     | [Solidity](https://t.me/solidity_lang)                   | 技术         | Solidity 语言      |
 | 开发者     | [Chainlink Dev](https://t.me/chainlinkofficial)          | 预言机        | Chainlink 开发     |
-| 开发者     | [Substrate Technical](https://t.me/SubstrateTechnical)   | 波卡         | Substrate 技术     |
 | 开发者     | [Rust Blockchain](https://t.me/rust_blockchain)          | 技术         | Rust + 区块链       |
-| 开发者     | [Hardhat](https://t.me/HardhatPlugin)                    | 技术         | Hardhat 工具       |
-| 开发者     | [Move Language](https://t.me/move_language)              | Aptos/Sui  | Move 语言群         |
 | 开发者     | [Cosmos SDK](https://t.me/cosmosdev)                     | Cosmos     | Cosmos 开发        |
 | 开发者     | [Web3.js](https://t.me/web3js)                           | 技术         | web3.js 库        |
-| 开发者     | [EthGlobal Hack](https://t.me/ethglobal)                 | 黑客松        | ETH 黑客松          |
 | 媒体/研究   | [CoinDesk News](https://t.me/coindesk_news)              | 媒体         | CoinDesk 新闻      |
 | 媒体/研究   | [Cointelegraph](https://t.me/cointelegraph)              | 媒体         | Cointelegraph 新闻 |
-| 媒体/研究   | [The Block](https://t.me/TheBlock_)                      | 媒体         | The Block 快讯     |
 | 媒体/研究   | [Messari](https://t.me/MessariCrypto)                    | 研究         | Messari 洞见       |
 | 媒体/研究   | [Decrypt](https://t.me/Decrypt77)                        | 媒体         | Decrypt 新闻       |
 | 媒体/研究   | [Bankless](https://t.me/BanklessHQ)                      | 媒体         | Bankless 资讯      |
 | 媒体/研究   | [CryptoSlate](https://t.me/CryptoSlate)                  | 媒体         | CryptoSlate 新闻   |
 | 媒体/研究   | [Foresight News](https://t.me/foresight_news)            | 媒体         | Foresight 英文     |
-| 媒体/研究   | [Footprint Analytics](https://t.me/FootprintAnalytics)   | 数据         | Footprint 数据     |
 | 媒体/研究   | [CryptoQuant](https://t.me/cryptoquant_official)         | 数据         | 链上指标 CryptoQuant |
 | 交易信号    | [Crypto Pump Club](https://t.me/cryptoclubpump)          | 信号         | 拉盘预警             |
 | 交易信号    | [RAVEN Signals Pro](https://t.me/ravensignalspro)        | 信号         | 技术面洞察            |
